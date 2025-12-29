@@ -1,0 +1,20 @@
+Doomsday Algorithm Benchmark Metadata
+======================================
+
+Date: Sun Dec 28 18:50:25 EST 2025
+Hostname: MacBook-Air-2.local
+Go Version: go version go1.24.4 darwin/arm64
+OS: Darwin 25.1.0
+ProductName:		macOS
+ProductVersion:		26.1
+BuildVersion:		25B78
+CPU: Apple M2
+
+
+Benchmark Configuration
+-----------------------
+Runs: 100
+Iterations per run: 1000000
+CSV Output: results/benchmark_results.csv
+
+Command: go run . -run -runs=100 -iterations=1000000 -csv=results/benchmark_results.csv

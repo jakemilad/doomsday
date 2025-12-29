@@ -1,0 +1,901 @@
+run_number,test_date_name,year,month,day,custom_nanos,stdlib_nanos,custom_ns_per_op,stdlib_ns_per_op,speedup,custom_result,stdlib_result,results_match
+1,Leap Year Date,2024,2,29,6658542,17413958,6,17,2.6153,Thursday,Thursday,true
+1,Y2K,2000,1,1,5635917,14257833,5,14,2.5298,Saturday,Saturday,true
+1,Pre-Y2K,1999,12,31,4705958,12740375,4,12,2.7073,Friday,Friday,true
+1,Syrian Independence Day,1946,4,17,4339792,12209166,4,12,2.8133,Wednesday,Wednesday,true
+1,Bastille Day,1789,7,14,4185875,11807333,4,11,2.8208,Tuesday,Tuesday,true
+1,Communist Manifesto Publication,1848,2,21,4347625,11704000,4,11,2.6920,Monday,Monday,true
+1,Christmas 2025,2025,12,25,4259417,11575291,4,11,2.7176,Thursday,Thursday,true
+1,Moon Landing,1969,7,20,4173208,11776917,4,11,2.8220,Sunday,Sunday,true
+1,End of Supported Range,2099,12,31,4317500,11771791,4,11,2.7265,Thursday,Thursday,true
+2,Leap Year Date,2024,2,29,4983042,12008209,4,12,2.4098,Thursday,Thursday,true
+2,Y2K,2000,1,1,4520875,11877375,4,11,2.6272,Saturday,Saturday,true
+2,Pre-Y2K,1999,12,31,4236875,12094875,4,12,2.8547,Friday,Friday,true
+2,Syrian Independence Day,1946,4,17,4307709,11992459,4,11,2.7840,Wednesday,Wednesday,true
+2,Bastille Day,1789,7,14,4260792,11787250,4,11,2.7664,Tuesday,Tuesday,true
+2,Communist Manifesto Publication,1848,2,21,4448125,11676500,4,11,2.6250,Monday,Monday,true
+2,Christmas 2025,2025,12,25,4320166,12176167,4,12,2.8184,Thursday,Thursday,true
+2,Moon Landing,1969,7,20,4266667,11774459,4,11,2.7596,Sunday,Sunday,true
+2,End of Supported Range,2099,12,31,4287208,11700084,4,11,2.7291,Thursday,Thursday,true
+3,Leap Year Date,2024,2,29,4385375,11792042,4,11,2.6889,Thursday,Thursday,true
+3,Y2K,2000,1,1,4217625,11908291,4,11,2.8235,Saturday,Saturday,true
+3,Pre-Y2K,1999,12,31,4256167,11882166,4,11,2.7918,Friday,Friday,true
+3,Syrian Independence Day,1946,4,17,4168000,11923750,4,11,2.8608,Wednesday,Wednesday,true
+3,Bastille Day,1789,7,14,4207459,12059459,4,12,2.8662,Tuesday,Tuesday,true
+3,Communist Manifesto Publication,1848,2,21,4623208,12047416,4,12,2.6059,Monday,Monday,true
+3,Christmas 2025,2025,12,25,4291959,11785542,4,11,2.7460,Thursday,Thursday,true
+3,Moon Landing,1969,7,20,4267875,11749875,4,11,2.7531,Sunday,Sunday,true
+3,End of Supported Range,2099,12,31,4215417,11827000,4,11,2.8057,Thursday,Thursday,true
+4,Leap Year Date,2024,2,29,4460708,11867083,4,11,2.6604,Thursday,Thursday,true
+4,Y2K,2000,1,1,4382208,12063292,4,12,2.7528,Saturday,Saturday,true
+4,Pre-Y2K,1999,12,31,4198250,11767458,4,11,2.8029,Friday,Friday,true
+4,Syrian Independence Day,1946,4,17,4183833,11971625,4,11,2.8614,Wednesday,Wednesday,true
+4,Bastille Day,1789,7,14,4178958,11940875,4,11,2.8574,Tuesday,Tuesday,true
+4,Communist Manifesto Publication,1848,2,21,4332542,11901208,4,11,2.7469,Monday,Monday,true
+4,Christmas 2025,2025,12,25,4201542,11823917,4,11,2.8142,Thursday,Thursday,true
+4,Moon Landing,1969,7,20,4102208,11909208,4,11,2.9031,Sunday,Sunday,true
+4,End of Supported Range,2099,12,31,4145000,11938000,4,11,2.8801,Thursday,Thursday,true
+5,Leap Year Date,2024,2,29,4242500,12039167,4,12,2.8378,Thursday,Thursday,true
+5,Y2K,2000,1,1,4273084,12068666,4,12,2.8243,Saturday,Saturday,true
+5,Pre-Y2K,1999,12,31,4213542,11906917,4,11,2.8259,Friday,Friday,true
+5,Syrian Independence Day,1946,4,17,4159291,12754750,4,12,3.0666,Wednesday,Wednesday,true
+5,Bastille Day,1789,7,14,4342584,12681084,4,12,2.9202,Tuesday,Tuesday,true
+5,Communist Manifesto Publication,1848,2,21,10660166,29463083,10,29,2.7638,Monday,Monday,true
+5,Christmas 2025,2025,12,25,11269750,56022625,11,56,4.9711,Thursday,Thursday,true
+5,Moon Landing,1969,7,20,4416583,19167708,4,19,4.3399,Sunday,Sunday,true
+5,End of Supported Range,2099,12,31,4415083,11891916,4,11,2.6935,Thursday,Thursday,true
+6,Leap Year Date,2024,2,29,4836417,12402292,4,12,2.5644,Thursday,Thursday,true
+6,Y2K,2000,1,1,4439459,11915375,4,11,2.6840,Saturday,Saturday,true
+6,Pre-Y2K,1999,12,31,4250500,11829334,4,11,2.7830,Friday,Friday,true
+6,Syrian Independence Day,1946,4,17,4206625,11936292,4,11,2.8375,Wednesday,Wednesday,true
+6,Bastille Day,1789,7,14,4240250,11796792,4,11,2.7821,Tuesday,Tuesday,true
+6,Communist Manifesto Publication,1848,2,21,4450042,12486667,4,12,2.8060,Monday,Monday,true
+6,Christmas 2025,2025,12,25,4558500,11880958,4,11,2.6063,Thursday,Thursday,true
+6,Moon Landing,1969,7,20,4228750,11822250,4,11,2.7957,Sunday,Sunday,true
+6,End of Supported Range,2099,12,31,4320375,11813666,4,11,2.7344,Thursday,Thursday,true
+7,Leap Year Date,2024,2,29,4404125,11853333,4,11,2.6914,Thursday,Thursday,true
+7,Y2K,2000,1,1,4337208,11838417,4,11,2.7295,Saturday,Saturday,true
+7,Pre-Y2K,1999,12,31,4204125,12193000,4,12,2.9002,Friday,Friday,true
+7,Syrian Independence Day,1946,4,17,4258625,11920917,4,11,2.7992,Wednesday,Wednesday,true
+7,Bastille Day,1789,7,14,4196042,11876291,4,11,2.8304,Tuesday,Tuesday,true
+7,Communist Manifesto Publication,1848,2,21,4430167,12043791,4,12,2.7186,Monday,Monday,true
+7,Christmas 2025,2025,12,25,4275500,12101167,4,12,2.8304,Thursday,Thursday,true
+7,Moon Landing,1969,7,20,4219459,11964500,4,11,2.8356,Sunday,Sunday,true
+7,End of Supported Range,2099,12,31,4283459,12201291,4,12,2.8485,Thursday,Thursday,true
+8,Leap Year Date,2024,2,29,4435542,11913833,4,11,2.6860,Thursday,Thursday,true
+8,Y2K,2000,1,1,4417042,11894792,4,11,2.6929,Saturday,Saturday,true
+8,Pre-Y2K,1999,12,31,4150958,12373542,4,12,2.9809,Friday,Friday,true
+8,Syrian Independence Day,1946,4,17,4191791,11979375,4,11,2.8578,Wednesday,Wednesday,true
+8,Bastille Day,1789,7,14,4149875,11906125,4,11,2.8690,Tuesday,Tuesday,true
+8,Communist Manifesto Publication,1848,2,21,4449750,11957084,4,11,2.6871,Monday,Monday,true
+8,Christmas 2025,2025,12,25,4268458,12099083,4,12,2.8345,Thursday,Thursday,true
+8,Moon Landing,1969,7,20,4229042,12217125,4,12,2.8889,Sunday,Sunday,true
+8,End of Supported Range,2099,12,31,4307250,11924834,4,11,2.7685,Thursday,Thursday,true
+9,Leap Year Date,2024,2,29,4369416,11757708,4,11,2.6909,Thursday,Thursday,true
+9,Y2K,2000,1,1,4370042,11814417,4,11,2.7035,Saturday,Saturday,true
+9,Pre-Y2K,1999,12,31,4177042,11974666,4,11,2.8668,Friday,Friday,true
+9,Syrian Independence Day,1946,4,17,4559709,12170792,4,12,2.6692,Wednesday,Wednesday,true
+9,Bastille Day,1789,7,14,4271292,11927750,4,11,2.7925,Tuesday,Tuesday,true
+9,Communist Manifesto Publication,1848,2,21,4356083,11984167,4,11,2.7511,Monday,Monday,true
+9,Christmas 2025,2025,12,25,4303250,11892625,4,11,2.7636,Thursday,Thursday,true
+9,Moon Landing,1969,7,20,4201833,11908208,4,11,2.8341,Sunday,Sunday,true
+9,End of Supported Range,2099,12,31,4179042,12131208,4,12,2.9029,Thursday,Thursday,true
+10,Leap Year Date,2024,2,29,4348542,11924500,4,11,2.7422,Thursday,Thursday,true
+10,Y2K,2000,1,1,4422667,11973000,4,11,2.7072,Saturday,Saturday,true
+10,Pre-Y2K,1999,12,31,4115709,11959625,4,11,2.9058,Friday,Friday,true
+10,Syrian Independence Day,1946,4,17,4117542,11842458,4,11,2.8761,Wednesday,Wednesday,true
+10,Bastille Day,1789,7,14,4186667,11854417,4,11,2.8315,Tuesday,Tuesday,true
+10,Communist Manifesto Publication,1848,2,21,4449667,11899625,4,11,2.6743,Monday,Monday,true
+10,Christmas 2025,2025,12,25,4389042,12334417,4,12,2.8103,Thursday,Thursday,true
+10,Moon Landing,1969,7,20,4194750,11879334,4,11,2.8320,Sunday,Sunday,true
+10,End of Supported Range,2099,12,31,4314041,11878292,4,11,2.7534,Thursday,Thursday,true
+11,Leap Year Date,2024,2,29,4493917,11809333,4,11,2.6278,Thursday,Thursday,true
+11,Y2K,2000,1,1,4713333,12046208,4,12,2.5558,Saturday,Saturday,true
+11,Pre-Y2K,1999,12,31,4360209,11866916,4,11,2.7216,Friday,Friday,true
+11,Syrian Independence Day,1946,4,17,4244208,11816583,4,11,2.7842,Wednesday,Wednesday,true
+11,Bastille Day,1789,7,14,4260000,11879083,4,11,2.7885,Tuesday,Tuesday,true
+11,Communist Manifesto Publication,1848,2,21,4457208,11804208,4,11,2.6483,Monday,Monday,true
+11,Christmas 2025,2025,12,25,4729458,11880291,4,11,2.5120,Thursday,Thursday,true
+11,Moon Landing,1969,7,20,4314625,11802334,4,11,2.7354,Sunday,Sunday,true
+11,End of Supported Range,2099,12,31,4294875,11838917,4,11,2.7565,Thursday,Thursday,true
+12,Leap Year Date,2024,2,29,4360750,12243375,4,12,2.8076,Thursday,Thursday,true
+12,Y2K,2000,1,1,4541791,11992542,4,11,2.6405,Saturday,Saturday,true
+12,Pre-Y2K,1999,12,31,4159041,12144292,4,12,2.9200,Friday,Friday,true
+12,Syrian Independence Day,1946,4,17,4200334,11981375,4,11,2.8525,Wednesday,Wednesday,true
+12,Bastille Day,1789,7,14,4170792,11898125,4,11,2.8527,Tuesday,Tuesday,true
+12,Communist Manifesto Publication,1848,2,21,4422750,11865708,4,11,2.6829,Monday,Monday,true
+12,Christmas 2025,2025,12,25,4248959,11970250,4,11,2.8172,Thursday,Thursday,true
+12,Moon Landing,1969,7,20,4159166,12207083,4,12,2.9350,Sunday,Sunday,true
+12,End of Supported Range,2099,12,31,4392666,11939667,4,11,2.7181,Thursday,Thursday,true
+13,Leap Year Date,2024,2,29,4358625,11975042,4,11,2.7474,Thursday,Thursday,true
+13,Y2K,2000,1,1,4356250,11859125,4,11,2.7223,Saturday,Saturday,true
+13,Pre-Y2K,1999,12,31,4219625,12138875,4,12,2.8768,Friday,Friday,true
+13,Syrian Independence Day,1946,4,17,4192958,11950750,4,11,2.8502,Wednesday,Wednesday,true
+13,Bastille Day,1789,7,14,4394166,12058083,4,12,2.7441,Tuesday,Tuesday,true
+13,Communist Manifesto Publication,1848,2,21,4439792,11946792,4,11,2.6908,Monday,Monday,true
+13,Christmas 2025,2025,12,25,4263292,11872084,4,11,2.7847,Thursday,Thursday,true
+13,Moon Landing,1969,7,20,4179208,11886333,4,11,2.8442,Sunday,Sunday,true
+13,End of Supported Range,2099,12,31,4389042,11896125,4,11,2.7104,Thursday,Thursday,true
+14,Leap Year Date,2024,2,29,4381167,11896041,4,11,2.7153,Thursday,Thursday,true
+14,Y2K,2000,1,1,4337667,11807916,4,11,2.7222,Saturday,Saturday,true
+14,Pre-Y2K,1999,12,31,4177666,12050125,4,12,2.8844,Friday,Friday,true
+14,Syrian Independence Day,1946,4,17,4349625,14798792,4,14,3.4023,Wednesday,Wednesday,true
+14,Bastille Day,1789,7,14,4613833,12370542,4,12,2.6812,Tuesday,Tuesday,true
+14,Communist Manifesto Publication,1848,2,21,4529375,12480833,4,12,2.7555,Monday,Monday,true
+14,Christmas 2025,2025,12,25,4280792,11869125,4,11,2.7726,Thursday,Thursday,true
+14,Moon Landing,1969,7,20,4430541,12550875,4,12,2.8328,Sunday,Sunday,true
+14,End of Supported Range,2099,12,31,4298792,12425666,4,12,2.8905,Thursday,Thursday,true
+15,Leap Year Date,2024,2,29,4501959,12530917,4,12,2.7834,Thursday,Thursday,true
+15,Y2K,2000,1,1,4840958,12520042,4,12,2.5863,Saturday,Saturday,true
+15,Pre-Y2K,1999,12,31,4466625,12617417,4,12,2.8248,Friday,Friday,true
+15,Syrian Independence Day,1946,4,17,4337625,12332708,4,12,2.8432,Wednesday,Wednesday,true
+15,Bastille Day,1789,7,14,4332958,13214083,4,13,3.0497,Tuesday,Tuesday,true
+15,Communist Manifesto Publication,1848,2,21,4580541,13039625,4,13,2.8467,Monday,Monday,true
+15,Christmas 2025,2025,12,25,4507542,13012375,4,13,2.8868,Thursday,Thursday,true
+15,Moon Landing,1969,7,20,4618167,11929208,4,11,2.5831,Sunday,Sunday,true
+15,End of Supported Range,2099,12,31,4294792,11825875,4,11,2.7535,Thursday,Thursday,true
+16,Leap Year Date,2024,2,29,4358375,11935291,4,11,2.7385,Thursday,Thursday,true
+16,Y2K,2000,1,1,4446125,12316292,4,12,2.7701,Saturday,Saturday,true
+16,Pre-Y2K,1999,12,31,4192041,11813167,4,11,2.8180,Friday,Friday,true
+16,Syrian Independence Day,1946,4,17,4223875,11847541,4,11,2.8049,Wednesday,Wednesday,true
+16,Bastille Day,1789,7,14,4186875,11909542,4,11,2.8445,Tuesday,Tuesday,true
+16,Communist Manifesto Publication,1848,2,21,4420583,12213167,4,12,2.7628,Monday,Monday,true
+16,Christmas 2025,2025,12,25,4315166,11890541,4,11,2.7555,Thursday,Thursday,true
+16,Moon Landing,1969,7,20,4184917,11895709,4,11,2.8425,Sunday,Sunday,true
+16,End of Supported Range,2099,12,31,4295542,11837125,4,11,2.7557,Thursday,Thursday,true
+17,Leap Year Date,2024,2,29,4447041,11810500,4,11,2.6558,Thursday,Thursday,true
+17,Y2K,2000,1,1,4361125,11987708,4,11,2.7488,Saturday,Saturday,true
+17,Pre-Y2K,1999,12,31,4269084,11826291,4,11,2.7702,Friday,Friday,true
+17,Syrian Independence Day,1946,4,17,4240708,11831917,4,11,2.7901,Wednesday,Wednesday,true
+17,Bastille Day,1789,7,14,4209291,12212750,4,12,2.9014,Tuesday,Tuesday,true
+17,Communist Manifesto Publication,1848,2,21,4526375,11854833,4,11,2.6191,Monday,Monday,true
+17,Christmas 2025,2025,12,25,4383416,12076041,4,12,2.7549,Thursday,Thursday,true
+17,Moon Landing,1969,7,20,4169959,11926959,4,11,2.8602,Sunday,Sunday,true
+17,End of Supported Range,2099,12,31,4303250,11905750,4,11,2.7667,Thursday,Thursday,true
+18,Leap Year Date,2024,2,29,4389416,11939250,4,11,2.7200,Thursday,Thursday,true
+18,Y2K,2000,1,1,4380125,11880125,4,11,2.7123,Saturday,Saturday,true
+18,Pre-Y2K,1999,12,31,4181791,11889084,4,11,2.8431,Friday,Friday,true
+18,Syrian Independence Day,1946,4,17,4439834,12520792,4,12,2.8201,Wednesday,Wednesday,true
+18,Bastille Day,1789,7,14,4246917,12087292,4,12,2.8461,Tuesday,Tuesday,true
+18,Communist Manifesto Publication,1848,2,21,4438333,11892542,4,11,2.6795,Monday,Monday,true
+18,Christmas 2025,2025,12,25,4276542,11869875,4,11,2.7756,Thursday,Thursday,true
+18,Moon Landing,1969,7,20,4217292,12137375,4,12,2.8780,Sunday,Sunday,true
+18,End of Supported Range,2099,12,31,4544292,11936166,4,11,2.6266,Thursday,Thursday,true
+19,Leap Year Date,2024,2,29,4414042,11866208,4,11,2.6883,Thursday,Thursday,true
+19,Y2K,2000,1,1,4411958,11904083,4,11,2.6981,Saturday,Saturday,true
+19,Pre-Y2K,1999,12,31,4243291,11807750,4,11,2.7827,Friday,Friday,true
+19,Syrian Independence Day,1946,4,17,4238000,11821875,4,11,2.7895,Wednesday,Wednesday,true
+19,Bastille Day,1789,7,14,4295417,11903000,4,11,2.7711,Tuesday,Tuesday,true
+19,Communist Manifesto Publication,1848,2,21,4469208,11821333,4,11,2.6451,Monday,Monday,true
+19,Christmas 2025,2025,12,25,4335083,11904666,4,11,2.7461,Thursday,Thursday,true
+19,Moon Landing,1969,7,20,4222917,11971458,4,11,2.8349,Sunday,Sunday,true
+19,End of Supported Range,2099,12,31,4414959,12027417,4,12,2.7242,Thursday,Thursday,true
+20,Leap Year Date,2024,2,29,5103708,11873416,5,11,2.3264,Thursday,Thursday,true
+20,Y2K,2000,1,1,4409875,11813833,4,11,2.6789,Saturday,Saturday,true
+20,Pre-Y2K,1999,12,31,4200083,12315458,4,12,2.9322,Friday,Friday,true
+20,Syrian Independence Day,1946,4,17,4313833,11799209,4,11,2.7352,Wednesday,Wednesday,true
+20,Bastille Day,1789,7,14,4174958,11838583,4,11,2.8356,Tuesday,Tuesday,true
+20,Communist Manifesto Publication,1848,2,21,4419792,11918583,4,11,2.6966,Monday,Monday,true
+20,Christmas 2025,2025,12,25,4265375,11925375,4,11,2.7959,Thursday,Thursday,true
+20,Moon Landing,1969,7,20,4195250,11820500,4,11,2.8176,Sunday,Sunday,true
+20,End of Supported Range,2099,12,31,4266833,11883917,4,11,2.7852,Thursday,Thursday,true
+21,Leap Year Date,2024,2,29,4409708,12036917,4,12,2.7296,Thursday,Thursday,true
+21,Y2K,2000,1,1,4359375,12057500,4,12,2.7659,Saturday,Saturday,true
+21,Pre-Y2K,1999,12,31,4242083,12040916,4,12,2.8384,Friday,Friday,true
+21,Syrian Independence Day,1946,4,17,4210083,12059333,4,12,2.8644,Wednesday,Wednesday,true
+21,Bastille Day,1789,7,14,4174625,11891750,4,11,2.8486,Tuesday,Tuesday,true
+21,Communist Manifesto Publication,1848,2,21,4386375,12309167,4,12,2.8062,Monday,Monday,true
+21,Christmas 2025,2025,12,25,4317667,12057083,4,12,2.7925,Thursday,Thursday,true
+21,Moon Landing,1969,7,20,4154875,12206083,4,12,2.9378,Sunday,Sunday,true
+21,End of Supported Range,2099,12,31,4271625,11930875,4,11,2.7931,Thursday,Thursday,true
+22,Leap Year Date,2024,2,29,4389042,11944917,4,11,2.7215,Thursday,Thursday,true
+22,Y2K,2000,1,1,4394208,12220584,4,12,2.7811,Saturday,Saturday,true
+22,Pre-Y2K,1999,12,31,4160000,12036167,4,12,2.8933,Friday,Friday,true
+22,Syrian Independence Day,1946,4,17,4165791,11904542,4,11,2.8577,Wednesday,Wednesday,true
+22,Bastille Day,1789,7,14,4187333,11946083,4,11,2.8529,Tuesday,Tuesday,true
+22,Communist Manifesto Publication,1848,2,21,4445041,12011000,4,12,2.7021,Monday,Monday,true
+22,Christmas 2025,2025,12,25,4272167,11895459,4,11,2.7844,Thursday,Thursday,true
+22,Moon Landing,1969,7,20,4282209,11862750,4,11,2.7702,Sunday,Sunday,true
+22,End of Supported Range,2099,12,31,4293250,11898000,4,11,2.7713,Thursday,Thursday,true
+23,Leap Year Date,2024,2,29,4823917,11934250,4,11,2.4740,Thursday,Thursday,true
+23,Y2K,2000,1,1,4375667,11818167,4,11,2.7009,Saturday,Saturday,true
+23,Pre-Y2K,1999,12,31,4208209,12040708,4,12,2.8612,Friday,Friday,true
+23,Syrian Independence Day,1946,4,17,4178834,11927416,4,11,2.8542,Wednesday,Wednesday,true
+23,Bastille Day,1789,7,14,4205375,11861250,4,11,2.8205,Tuesday,Tuesday,true
+23,Communist Manifesto Publication,1848,2,21,4410667,11872375,4,11,2.6917,Monday,Monday,true
+23,Christmas 2025,2025,12,25,4274750,11879209,4,11,2.7789,Thursday,Thursday,true
+23,Moon Landing,1969,7,20,4215041,11810833,4,11,2.8021,Sunday,Sunday,true
+23,End of Supported Range,2099,12,31,4616958,12021917,4,12,2.6039,Thursday,Thursday,true
+24,Leap Year Date,2024,2,29,4499500,11821209,4,11,2.6272,Thursday,Thursday,true
+24,Y2K,2000,1,1,4428500,11809125,4,11,2.6666,Saturday,Saturday,true
+24,Pre-Y2K,1999,12,31,4240083,11863542,4,11,2.7980,Friday,Friday,true
+24,Syrian Independence Day,1946,4,17,4237584,12304416,4,12,2.9036,Wednesday,Wednesday,true
+24,Bastille Day,1789,7,14,4396834,11808083,4,11,2.6856,Tuesday,Tuesday,true
+24,Communist Manifesto Publication,1848,2,21,4479417,11880250,4,11,2.6522,Monday,Monday,true
+24,Christmas 2025,2025,12,25,4352625,11848000,4,11,2.7220,Thursday,Thursday,true
+24,Moon Landing,1969,7,20,4274625,11863333,4,11,2.7753,Sunday,Sunday,true
+24,End of Supported Range,2099,12,31,4332958,11875708,4,11,2.7408,Thursday,Thursday,true
+25,Leap Year Date,2024,2,29,4430209,11883292,4,11,2.6823,Thursday,Thursday,true
+25,Y2K,2000,1,1,4367250,11857125,4,11,2.7150,Saturday,Saturday,true
+25,Pre-Y2K,1999,12,31,4366042,12049208,4,12,2.7598,Friday,Friday,true
+25,Syrian Independence Day,1946,4,17,4168792,12119250,4,12,2.9071,Wednesday,Wednesday,true
+25,Bastille Day,1789,7,14,4203958,12036750,4,12,2.8632,Tuesday,Tuesday,true
+25,Communist Manifesto Publication,1848,2,21,4415417,12004875,4,12,2.7189,Monday,Monday,true
+25,Christmas 2025,2025,12,25,4358292,12750875,4,12,2.9257,Thursday,Thursday,true
+25,Moon Landing,1969,7,20,4180625,11873042,4,11,2.8400,Sunday,Sunday,true
+25,End of Supported Range,2099,12,31,4313083,11881542,4,11,2.7548,Thursday,Thursday,true
+26,Leap Year Date,2024,2,29,4367584,11898791,4,11,2.7243,Thursday,Thursday,true
+26,Y2K,2000,1,1,4363125,11998209,4,11,2.7499,Saturday,Saturday,true
+26,Pre-Y2K,1999,12,31,4180333,11938333,4,11,2.8558,Friday,Friday,true
+26,Syrian Independence Day,1946,4,17,4155000,11905333,4,11,2.8653,Wednesday,Wednesday,true
+26,Bastille Day,1789,7,14,4151417,11865875,4,11,2.8583,Tuesday,Tuesday,true
+26,Communist Manifesto Publication,1848,2,21,4457000,12186333,4,12,2.7342,Monday,Monday,true
+26,Christmas 2025,2025,12,25,4298042,12105042,4,12,2.8164,Thursday,Thursday,true
+26,Moon Landing,1969,7,20,4271583,11919125,4,11,2.7903,Sunday,Sunday,true
+26,End of Supported Range,2099,12,31,4293250,11849292,4,11,2.7600,Thursday,Thursday,true
+27,Leap Year Date,2024,2,29,4390083,11874042,4,11,2.7047,Thursday,Thursday,true
+27,Y2K,2000,1,1,4669375,11921791,4,11,2.5532,Saturday,Saturday,true
+27,Pre-Y2K,1999,12,31,4155334,11877209,4,11,2.8583,Friday,Friday,true
+27,Syrian Independence Day,1946,4,17,4173291,11881917,4,11,2.8471,Wednesday,Wednesday,true
+27,Bastille Day,1789,7,14,4149458,11848334,4,11,2.8554,Tuesday,Tuesday,true
+27,Communist Manifesto Publication,1848,2,21,4439958,11828750,4,11,2.6642,Monday,Monday,true
+27,Christmas 2025,2025,12,25,4305833,12091750,4,12,2.8082,Thursday,Thursday,true
+27,Moon Landing,1969,7,20,4224958,11906667,4,11,2.8182,Sunday,Sunday,true
+27,End of Supported Range,2099,12,31,4335167,11875750,4,11,2.7394,Thursday,Thursday,true
+28,Leap Year Date,2024,2,29,4674541,12784625,4,12,2.7349,Thursday,Thursday,true
+28,Y2K,2000,1,1,4694166,12721542,4,12,2.7101,Saturday,Saturday,true
+28,Pre-Y2K,1999,12,31,4248708,11932500,4,11,2.8085,Friday,Friday,true
+28,Syrian Independence Day,1946,4,17,4240709,11865875,4,11,2.7981,Wednesday,Wednesday,true
+28,Bastille Day,1789,7,14,4178833,12378709,4,12,2.9622,Tuesday,Tuesday,true
+28,Communist Manifesto Publication,1848,2,21,4459250,12365958,4,12,2.7731,Monday,Monday,true
+28,Christmas 2025,2025,12,25,4337625,12601250,4,12,2.9051,Thursday,Thursday,true
+28,Moon Landing,1969,7,20,4859042,12882167,4,12,2.6512,Sunday,Sunday,true
+28,End of Supported Range,2099,12,31,4275167,12057584,4,12,2.8204,Thursday,Thursday,true
+29,Leap Year Date,2024,2,29,4359334,11961000,4,11,2.7438,Thursday,Thursday,true
+29,Y2K,2000,1,1,4368708,12165250,4,12,2.7846,Saturday,Saturday,true
+29,Pre-Y2K,1999,12,31,4165417,11857750,4,11,2.8467,Friday,Friday,true
+29,Syrian Independence Day,1946,4,17,4287125,12518041,4,12,2.9199,Wednesday,Wednesday,true
+29,Bastille Day,1789,7,14,4260708,12177833,4,12,2.8582,Tuesday,Tuesday,true
+29,Communist Manifesto Publication,1848,2,21,4404542,12001541,4,12,2.7248,Monday,Monday,true
+29,Christmas 2025,2025,12,25,4261125,11904375,4,11,2.7937,Thursday,Thursday,true
+29,Moon Landing,1969,7,20,4182709,12300459,4,12,2.9408,Sunday,Sunday,true
+29,End of Supported Range,2099,12,31,4324042,12264583,4,12,2.8364,Thursday,Thursday,true
+30,Leap Year Date,2024,2,29,4387292,12013542,4,12,2.7383,Thursday,Thursday,true
+30,Y2K,2000,1,1,4351708,11881833,4,11,2.7304,Saturday,Saturday,true
+30,Pre-Y2K,1999,12,31,4194250,11870459,4,11,2.8302,Friday,Friday,true
+30,Syrian Independence Day,1946,4,17,4162708,11862167,4,11,2.8496,Wednesday,Wednesday,true
+30,Bastille Day,1789,7,14,4186792,11888750,4,11,2.8396,Tuesday,Tuesday,true
+30,Communist Manifesto Publication,1848,2,21,4494750,11808291,4,11,2.6271,Monday,Monday,true
+30,Christmas 2025,2025,12,25,4308791,11823417,4,11,2.7440,Thursday,Thursday,true
+30,Moon Landing,1969,7,20,4184459,11879250,4,11,2.8389,Sunday,Sunday,true
+30,End of Supported Range,2099,12,31,4383500,11794583,4,11,2.6907,Thursday,Thursday,true
+31,Leap Year Date,2024,2,29,4487334,11990791,4,11,2.6721,Thursday,Thursday,true
+31,Y2K,2000,1,1,4566208,11995916,4,11,2.6271,Saturday,Saturday,true
+31,Pre-Y2K,1999,12,31,4376250,11910000,4,11,2.7215,Friday,Friday,true
+31,Syrian Independence Day,1946,4,17,4261000,11836500,4,11,2.7779,Wednesday,Wednesday,true
+31,Bastille Day,1789,7,14,4197833,11858333,4,11,2.8249,Tuesday,Tuesday,true
+31,Communist Manifesto Publication,1848,2,21,4428208,11941667,4,11,2.6967,Monday,Monday,true
+31,Christmas 2025,2025,12,25,4308291,11980167,4,11,2.7807,Thursday,Thursday,true
+31,Moon Landing,1969,7,20,4202959,11869416,4,11,2.8241,Sunday,Sunday,true
+31,End of Supported Range,2099,12,31,4317708,11859375,4,11,2.7467,Thursday,Thursday,true
+32,Leap Year Date,2024,2,29,4485625,12272917,4,12,2.7361,Thursday,Thursday,true
+32,Y2K,2000,1,1,4376084,12124500,4,12,2.7706,Saturday,Saturday,true
+32,Pre-Y2K,1999,12,31,4207542,12104500,4,12,2.8769,Friday,Friday,true
+32,Syrian Independence Day,1946,4,17,4176541,11950500,4,11,2.8613,Wednesday,Wednesday,true
+32,Bastille Day,1789,7,14,4186292,11824833,4,11,2.8247,Tuesday,Tuesday,true
+32,Communist Manifesto Publication,1848,2,21,4430000,12226041,4,12,2.7598,Monday,Monday,true
+32,Christmas 2025,2025,12,25,4364584,11868291,4,11,2.7192,Thursday,Thursday,true
+32,Moon Landing,1969,7,20,4209250,11848708,4,11,2.8149,Sunday,Sunday,true
+32,End of Supported Range,2099,12,31,4381250,11952292,4,11,2.7281,Thursday,Thursday,true
+33,Leap Year Date,2024,2,29,4428542,11866875,4,11,2.6796,Thursday,Thursday,true
+33,Y2K,2000,1,1,4379875,11874291,4,11,2.7111,Saturday,Saturday,true
+33,Pre-Y2K,1999,12,31,4228458,12189375,4,12,2.8827,Friday,Friday,true
+33,Syrian Independence Day,1946,4,17,4157250,11900958,4,11,2.8627,Wednesday,Wednesday,true
+33,Bastille Day,1789,7,14,4158583,11838958,4,11,2.8469,Tuesday,Tuesday,true
+33,Communist Manifesto Publication,1848,2,21,4399000,11981167,4,11,2.7236,Monday,Monday,true
+33,Christmas 2025,2025,12,25,4259166,11830875,4,11,2.7777,Thursday,Thursday,true
+33,Moon Landing,1969,7,20,4155333,11838708,4,11,2.8490,Sunday,Sunday,true
+33,End of Supported Range,2099,12,31,4286000,12302917,4,12,2.8705,Thursday,Thursday,true
+34,Leap Year Date,2024,2,29,4381416,11890208,4,11,2.7138,Thursday,Thursday,true
+34,Y2K,2000,1,1,4379084,11889459,4,11,2.7151,Saturday,Saturday,true
+34,Pre-Y2K,1999,12,31,4185208,11848250,4,11,2.8310,Friday,Friday,true
+34,Syrian Independence Day,1946,4,17,4169042,12230292,4,12,2.9336,Wednesday,Wednesday,true
+34,Bastille Day,1789,7,14,4175875,11946000,4,11,2.8607,Tuesday,Tuesday,true
+34,Communist Manifesto Publication,1848,2,21,4402625,11912334,4,11,2.7057,Monday,Monday,true
+34,Christmas 2025,2025,12,25,4259750,11879208,4,11,2.7887,Thursday,Thursday,true
+34,Moon Landing,1969,7,20,4170792,11837250,4,11,2.8381,Sunday,Sunday,true
+34,End of Supported Range,2099,12,31,4400542,12182750,4,12,2.7685,Thursday,Thursday,true
+35,Leap Year Date,2024,2,29,4511333,12051958,4,12,2.6715,Thursday,Thursday,true
+35,Y2K,2000,1,1,4412583,11920000,4,11,2.7014,Saturday,Saturday,true
+35,Pre-Y2K,1999,12,31,4189166,11893834,4,11,2.8392,Friday,Friday,true
+35,Syrian Independence Day,1946,4,17,4481083,12006208,4,12,2.6793,Wednesday,Wednesday,true
+35,Bastille Day,1789,7,14,4608000,12194666,4,12,2.6464,Tuesday,Tuesday,true
+35,Communist Manifesto Publication,1848,2,21,4590000,11905792,4,11,2.5939,Monday,Monday,true
+35,Christmas 2025,2025,12,25,4368875,11778958,4,11,2.6961,Thursday,Thursday,true
+35,Moon Landing,1969,7,20,4265125,11796750,4,11,2.7659,Sunday,Sunday,true
+35,End of Supported Range,2099,12,31,4304792,11935250,4,11,2.7725,Thursday,Thursday,true
+36,Leap Year Date,2024,2,29,4431750,11785792,4,11,2.6594,Thursday,Thursday,true
+36,Y2K,2000,1,1,4393083,11766875,4,11,2.6785,Saturday,Saturday,true
+36,Pre-Y2K,1999,12,31,4244916,11829791,4,11,2.7868,Friday,Friday,true
+36,Syrian Independence Day,1946,4,17,4261083,11875542,4,11,2.7870,Wednesday,Wednesday,true
+36,Bastille Day,1789,7,14,4195875,11832125,4,11,2.8199,Tuesday,Tuesday,true
+36,Communist Manifesto Publication,1848,2,21,4477584,12287667,4,12,2.7443,Monday,Monday,true
+36,Christmas 2025,2025,12,25,4406375,12652917,4,12,2.8715,Thursday,Thursday,true
+36,Moon Landing,1969,7,20,4295333,12290292,4,12,2.8613,Sunday,Sunday,true
+36,End of Supported Range,2099,12,31,4311375,11816250,4,11,2.7407,Thursday,Thursday,true
+37,Leap Year Date,2024,2,29,4387375,11854125,4,11,2.7019,Thursday,Thursday,true
+37,Y2K,2000,1,1,4370083,11835667,4,11,2.7083,Saturday,Saturday,true
+37,Pre-Y2K,1999,12,31,4186167,11878250,4,11,2.8375,Friday,Friday,true
+37,Syrian Independence Day,1946,4,17,4204333,11824708,4,11,2.8125,Wednesday,Wednesday,true
+37,Bastille Day,1789,7,14,4225250,11811125,4,11,2.7954,Tuesday,Tuesday,true
+37,Communist Manifesto Publication,1848,2,21,4409750,11915875,4,11,2.7022,Monday,Monday,true
+37,Christmas 2025,2025,12,25,4279833,12169583,4,12,2.8435,Thursday,Thursday,true
+37,Moon Landing,1969,7,20,4192209,11940167,4,11,2.8482,Sunday,Sunday,true
+37,End of Supported Range,2099,12,31,4285875,11875666,4,11,2.7709,Thursday,Thursday,true
+38,Leap Year Date,2024,2,29,4497333,12217708,4,12,2.7167,Thursday,Thursday,true
+38,Y2K,2000,1,1,4419667,11867459,4,11,2.6851,Saturday,Saturday,true
+38,Pre-Y2K,1999,12,31,4190500,11855833,4,11,2.8292,Friday,Friday,true
+38,Syrian Independence Day,1946,4,17,4188417,11802250,4,11,2.8178,Wednesday,Wednesday,true
+38,Bastille Day,1789,7,14,4159750,11896166,4,11,2.8598,Tuesday,Tuesday,true
+38,Communist Manifesto Publication,1848,2,21,4482875,11826542,4,11,2.6382,Monday,Monday,true
+38,Christmas 2025,2025,12,25,4262292,11879125,4,11,2.7870,Thursday,Thursday,true
+38,Moon Landing,1969,7,20,4170709,12550500,4,12,3.0092,Sunday,Sunday,true
+38,End of Supported Range,2099,12,31,4302250,11928583,4,11,2.7726,Thursday,Thursday,true
+39,Leap Year Date,2024,2,29,4422209,12006042,4,12,2.7149,Thursday,Thursday,true
+39,Y2K,2000,1,1,4368750,11849750,4,11,2.7124,Saturday,Saturday,true
+39,Pre-Y2K,1999,12,31,4153583,11840709,4,11,2.8507,Friday,Friday,true
+39,Syrian Independence Day,1946,4,17,4205959,11850500,4,11,2.8176,Wednesday,Wednesday,true
+39,Bastille Day,1789,7,14,4404750,12081333,4,12,2.7428,Tuesday,Tuesday,true
+39,Communist Manifesto Publication,1848,2,21,4411750,11858459,4,11,2.6879,Monday,Monday,true
+39,Christmas 2025,2025,12,25,4289833,11760417,4,11,2.7415,Thursday,Thursday,true
+39,Moon Landing,1969,7,20,4231834,11822500,4,11,2.7937,Sunday,Sunday,true
+39,End of Supported Range,2099,12,31,4379167,11870334,4,11,2.7106,Thursday,Thursday,true
+40,Leap Year Date,2024,2,29,4728500,11932625,4,11,2.5236,Thursday,Thursday,true
+40,Y2K,2000,1,1,4619500,11876125,4,11,2.5709,Saturday,Saturday,true
+40,Pre-Y2K,1999,12,31,4233625,11823833,4,11,2.7928,Friday,Friday,true
+40,Syrian Independence Day,1946,4,17,4278875,11921125,4,11,2.7860,Wednesday,Wednesday,true
+40,Bastille Day,1789,7,14,4191250,12235000,4,12,2.9192,Tuesday,Tuesday,true
+40,Communist Manifesto Publication,1848,2,21,4519458,11843125,4,11,2.6205,Monday,Monday,true
+40,Christmas 2025,2025,12,25,4316667,11808584,4,11,2.7356,Thursday,Thursday,true
+40,Moon Landing,1969,7,20,4217291,12366584,4,12,2.9324,Sunday,Sunday,true
+40,End of Supported Range,2099,12,31,4331292,11821459,4,11,2.7293,Thursday,Thursday,true
+41,Leap Year Date,2024,2,29,4443875,11891875,4,11,2.6760,Thursday,Thursday,true
+41,Y2K,2000,1,1,4346833,12003584,4,12,2.7615,Saturday,Saturday,true
+41,Pre-Y2K,1999,12,31,4227416,11915709,4,11,2.8187,Friday,Friday,true
+41,Syrian Independence Day,1946,4,17,4180875,11835834,4,11,2.8309,Wednesday,Wednesday,true
+41,Bastille Day,1789,7,14,4165458,11823542,4,11,2.8385,Tuesday,Tuesday,true
+41,Communist Manifesto Publication,1848,2,21,4386042,11812209,4,11,2.6931,Monday,Monday,true
+41,Christmas 2025,2025,12,25,4312708,11811916,4,11,2.7389,Thursday,Thursday,true
+41,Moon Landing,1969,7,20,4252666,12027792,4,12,2.8283,Sunday,Sunday,true
+41,End of Supported Range,2099,12,31,4352459,11865916,4,11,2.7263,Thursday,Thursday,true
+42,Leap Year Date,2024,2,29,4388000,11878333,4,11,2.7070,Thursday,Thursday,true
+42,Y2K,2000,1,1,4456250,12466958,4,12,2.7976,Saturday,Saturday,true
+42,Pre-Y2K,1999,12,31,4254584,12187584,4,12,2.8646,Friday,Friday,true
+42,Syrian Independence Day,1946,4,17,4200167,11926458,4,11,2.8395,Wednesday,Wednesday,true
+42,Bastille Day,1789,7,14,4176541,11852584,4,11,2.8379,Tuesday,Tuesday,true
+42,Communist Manifesto Publication,1848,2,21,4406792,11818500,4,11,2.6819,Monday,Monday,true
+42,Christmas 2025,2025,12,25,4297083,11825625,4,11,2.7520,Thursday,Thursday,true
+42,Moon Landing,1969,7,20,4170459,11889791,4,11,2.8510,Sunday,Sunday,true
+42,End of Supported Range,2099,12,31,4315042,11863791,4,11,2.7494,Thursday,Thursday,true
+43,Leap Year Date,2024,2,29,4399292,11807291,4,11,2.6839,Thursday,Thursday,true
+43,Y2K,2000,1,1,4354542,13199750,4,13,3.0313,Saturday,Saturday,true
+43,Pre-Y2K,1999,12,31,4603542,13245250,4,13,2.8772,Friday,Friday,true
+43,Syrian Independence Day,1946,4,17,4424042,12228917,4,12,2.7642,Wednesday,Wednesday,true
+43,Bastille Day,1789,7,14,4407750,12258250,4,12,2.7811,Tuesday,Tuesday,true
+43,Communist Manifesto Publication,1848,2,21,4771667,12298084,4,12,2.5773,Monday,Monday,true
+43,Christmas 2025,2025,12,25,4276667,12269875,4,12,2.8690,Thursday,Thursday,true
+43,Moon Landing,1969,7,20,4366500,11959083,4,11,2.7388,Sunday,Sunday,true
+43,End of Supported Range,2099,12,31,4617042,12859541,4,12,2.7852,Thursday,Thursday,true
+44,Leap Year Date,2024,2,29,4866125,12804167,4,12,2.6313,Thursday,Thursday,true
+44,Y2K,2000,1,1,4519500,12255833,4,12,2.7118,Saturday,Saturday,true
+44,Pre-Y2K,1999,12,31,4566042,12866333,4,12,2.8178,Friday,Friday,true
+44,Syrian Independence Day,1946,4,17,4446084,13019709,4,13,2.9284,Wednesday,Wednesday,true
+44,Bastille Day,1789,7,14,4481917,12176584,4,12,2.7168,Tuesday,Tuesday,true
+44,Communist Manifesto Publication,1848,2,21,4385125,11808792,4,11,2.6929,Monday,Monday,true
+44,Christmas 2025,2025,12,25,4298000,11814625,4,11,2.7489,Thursday,Thursday,true
+44,Moon Landing,1969,7,20,4191916,12060208,4,12,2.8770,Sunday,Sunday,true
+44,End of Supported Range,2099,12,31,4423541,11978792,4,11,2.7080,Thursday,Thursday,true
+45,Leap Year Date,2024,2,29,4353042,11830000,4,11,2.7176,Thursday,Thursday,true
+45,Y2K,2000,1,1,4430667,11852083,4,11,2.6750,Saturday,Saturday,true
+45,Pre-Y2K,1999,12,31,4163125,11847333,4,11,2.8458,Friday,Friday,true
+45,Syrian Independence Day,1946,4,17,4237583,11854167,4,11,2.7974,Wednesday,Wednesday,true
+45,Bastille Day,1789,7,14,4203750,12204625,4,12,2.9033,Tuesday,Tuesday,true
+45,Communist Manifesto Publication,1848,2,21,4378958,12412958,4,12,2.8347,Monday,Monday,true
+45,Christmas 2025,2025,12,25,4269667,11917750,4,11,2.7913,Thursday,Thursday,true
+45,Moon Landing,1969,7,20,4252708,11838125,4,11,2.7837,Sunday,Sunday,true
+45,End of Supported Range,2099,12,31,4334000,11860125,4,11,2.7365,Thursday,Thursday,true
+46,Leap Year Date,2024,2,29,4649125,12003167,4,12,2.5818,Thursday,Thursday,true
+46,Y2K,2000,1,1,4373334,11848708,4,11,2.7093,Saturday,Saturday,true
+46,Pre-Y2K,1999,12,31,4233334,12282542,4,12,2.9014,Friday,Friday,true
+46,Syrian Independence Day,1946,4,17,4204500,11825334,4,11,2.8125,Wednesday,Wednesday,true
+46,Bastille Day,1789,7,14,4193000,11839083,4,11,2.8235,Tuesday,Tuesday,true
+46,Communist Manifesto Publication,1848,2,21,4410625,12176083,4,12,2.7606,Monday,Monday,true
+46,Christmas 2025,2025,12,25,4280792,12017792,4,12,2.8074,Thursday,Thursday,true
+46,Moon Landing,1969,7,20,4156500,11867042,4,11,2.8551,Sunday,Sunday,true
+46,End of Supported Range,2099,12,31,4311750,11884292,4,11,2.7563,Thursday,Thursday,true
+47,Leap Year Date,2024,2,29,4380958,11824084,4,11,2.6990,Thursday,Thursday,true
+47,Y2K,2000,1,1,4359292,11828667,4,11,2.7134,Saturday,Saturday,true
+47,Pre-Y2K,1999,12,31,4218208,11940417,4,11,2.8307,Friday,Friday,true
+47,Syrian Independence Day,1946,4,17,4194125,11850167,4,11,2.8254,Wednesday,Wednesday,true
+47,Bastille Day,1789,7,14,4192584,11768041,4,11,2.8069,Tuesday,Tuesday,true
+47,Communist Manifesto Publication,1848,2,21,4418792,12167084,4,12,2.7535,Monday,Monday,true
+47,Christmas 2025,2025,12,25,4373750,11953792,4,11,2.7331,Thursday,Thursday,true
+47,Moon Landing,1969,7,20,4318208,11865292,4,11,2.7477,Sunday,Sunday,true
+47,End of Supported Range,2099,12,31,4321083,11807667,4,11,2.7326,Thursday,Thursday,true
+48,Leap Year Date,2024,2,29,4416375,11803917,4,11,2.6728,Thursday,Thursday,true
+48,Y2K,2000,1,1,4387041,11792291,4,11,2.6880,Saturday,Saturday,true
+48,Pre-Y2K,1999,12,31,4163000,11867708,4,11,2.8508,Friday,Friday,true
+48,Syrian Independence Day,1946,4,17,4164792,11876417,4,11,2.8516,Wednesday,Wednesday,true
+48,Bastille Day,1789,7,14,4155875,11824750,4,11,2.8453,Tuesday,Tuesday,true
+48,Communist Manifesto Publication,1848,2,21,4458666,11944208,4,11,2.6789,Monday,Monday,true
+48,Christmas 2025,2025,12,25,4297875,11806791,4,11,2.7471,Thursday,Thursday,true
+48,Moon Landing,1969,7,20,4181833,12109209,4,12,2.8957,Sunday,Sunday,true
+48,End of Supported Range,2099,12,31,4319958,11901000,4,11,2.7549,Thursday,Thursday,true
+49,Leap Year Date,2024,2,29,4638333,12366958,4,12,2.6663,Thursday,Thursday,true
+49,Y2K,2000,1,1,4376083,11974208,4,11,2.7363,Saturday,Saturday,true
+49,Pre-Y2K,1999,12,31,4209667,11866584,4,11,2.8189,Friday,Friday,true
+49,Syrian Independence Day,1946,4,17,4180000,11859416,4,11,2.8372,Wednesday,Wednesday,true
+49,Bastille Day,1789,7,14,4152708,11824625,4,11,2.8474,Tuesday,Tuesday,true
+49,Communist Manifesto Publication,1848,2,21,4409917,11891416,4,11,2.6965,Monday,Monday,true
+49,Christmas 2025,2025,12,25,4330333,11822459,4,11,2.7302,Thursday,Thursday,true
+49,Moon Landing,1969,7,20,4215916,11858875,4,11,2.8129,Sunday,Sunday,true
+49,End of Supported Range,2099,12,31,4292584,12134417,4,12,2.8268,Thursday,Thursday,true
+50,Leap Year Date,2024,2,29,4363750,11974250,4,11,2.7440,Thursday,Thursday,true
+50,Y2K,2000,1,1,4438750,13445417,4,13,3.0291,Saturday,Saturday,true
+50,Pre-Y2K,1999,12,31,4516542,13385042,4,13,2.9636,Friday,Friday,true
+50,Syrian Independence Day,1946,4,17,4442917,13729125,4,13,3.0901,Wednesday,Wednesday,true
+50,Bastille Day,1789,7,14,4200292,11817541,4,11,2.8135,Tuesday,Tuesday,true
+50,Communist Manifesto Publication,1848,2,21,4448750,11842666,4,11,2.6620,Monday,Monday,true
+50,Christmas 2025,2025,12,25,4258500,11919167,4,11,2.7989,Thursday,Thursday,true
+50,Moon Landing,1969,7,20,4173166,11807833,4,11,2.8295,Sunday,Sunday,true
+50,End of Supported Range,2099,12,31,4325292,11902875,4,11,2.7519,Thursday,Thursday,true
+51,Leap Year Date,2024,2,29,4398334,12247709,4,12,2.7846,Thursday,Thursday,true
+51,Y2K,2000,1,1,4347708,11932250,4,11,2.7445,Saturday,Saturday,true
+51,Pre-Y2K,1999,12,31,4226750,11801250,4,11,2.7920,Friday,Friday,true
+51,Syrian Independence Day,1946,4,17,4157042,11953250,4,11,2.8754,Wednesday,Wednesday,true
+51,Bastille Day,1789,7,14,4159500,12041917,4,12,2.8950,Tuesday,Tuesday,true
+51,Communist Manifesto Publication,1848,2,21,4504250,11991292,4,11,2.6622,Monday,Monday,true
+51,Christmas 2025,2025,12,25,4276167,12421041,4,12,2.9047,Thursday,Thursday,true
+51,Moon Landing,1969,7,20,4232125,11867042,4,11,2.8040,Sunday,Sunday,true
+51,End of Supported Range,2099,12,31,4259792,11918125,4,11,2.7978,Thursday,Thursday,true
+52,Leap Year Date,2024,2,29,4355666,11889667,4,11,2.7297,Thursday,Thursday,true
+52,Y2K,2000,1,1,4415208,12166916,4,12,2.7557,Saturday,Saturday,true
+52,Pre-Y2K,1999,12,31,4158667,11967416,4,11,2.8777,Friday,Friday,true
+52,Syrian Independence Day,1946,4,17,4151958,12166042,4,12,2.9302,Wednesday,Wednesday,true
+52,Bastille Day,1789,7,14,4261291,11914500,4,11,2.7960,Tuesday,Tuesday,true
+52,Communist Manifesto Publication,1848,2,21,4458000,11946291,4,11,2.6797,Monday,Monday,true
+52,Christmas 2025,2025,12,25,4264625,11975292,4,11,2.8081,Thursday,Thursday,true
+52,Moon Landing,1969,7,20,4182666,11776333,4,11,2.8155,Sunday,Sunday,true
+52,End of Supported Range,2099,12,31,4292542,11840166,4,11,2.7583,Thursday,Thursday,true
+53,Leap Year Date,2024,2,29,4389916,11897125,4,11,2.7101,Thursday,Thursday,true
+53,Y2K,2000,1,1,4683917,12008000,4,12,2.5637,Saturday,Saturday,true
+53,Pre-Y2K,1999,12,31,4233792,11957125,4,11,2.8242,Friday,Friday,true
+53,Syrian Independence Day,1946,4,17,4306250,11884333,4,11,2.7598,Wednesday,Wednesday,true
+53,Bastille Day,1789,7,14,4459041,11777000,4,11,2.6412,Tuesday,Tuesday,true
+53,Communist Manifesto Publication,1848,2,21,4489667,11867333,4,11,2.6433,Monday,Monday,true
+53,Christmas 2025,2025,12,25,4312916,11777875,4,11,2.7308,Thursday,Thursday,true
+53,Moon Landing,1969,7,20,4212750,11869458,4,11,2.8175,Sunday,Sunday,true
+53,End of Supported Range,2099,12,31,4400292,11944125,4,11,2.7144,Thursday,Thursday,true
+54,Leap Year Date,2024,2,29,4442792,11988875,4,11,2.6985,Thursday,Thursday,true
+54,Y2K,2000,1,1,4502375,11829375,4,11,2.6274,Saturday,Saturday,true
+54,Pre-Y2K,1999,12,31,4187333,11918500,4,11,2.8463,Friday,Friday,true
+54,Syrian Independence Day,1946,4,17,4173417,11973583,4,11,2.8690,Wednesday,Wednesday,true
+54,Bastille Day,1789,7,14,4172125,12419875,4,12,2.9769,Tuesday,Tuesday,true
+54,Communist Manifesto Publication,1848,2,21,4455875,11897667,4,11,2.6701,Monday,Monday,true
+54,Christmas 2025,2025,12,25,4265750,11811458,4,11,2.7689,Thursday,Thursday,true
+54,Moon Landing,1969,7,20,4155625,11826625,4,11,2.8459,Sunday,Sunday,true
+54,End of Supported Range,2099,12,31,4270917,11951334,4,11,2.7983,Thursday,Thursday,true
+55,Leap Year Date,2024,2,29,4422625,11881541,4,11,2.6865,Thursday,Thursday,true
+55,Y2K,2000,1,1,4335625,11861791,4,11,2.7359,Saturday,Saturday,true
+55,Pre-Y2K,1999,12,31,4162833,11802416,4,11,2.8352,Friday,Friday,true
+55,Syrian Independence Day,1946,4,17,4170333,12042708,4,12,2.8877,Wednesday,Wednesday,true
+55,Bastille Day,1789,7,14,4226125,12284125,4,12,2.9067,Tuesday,Tuesday,true
+55,Communist Manifesto Publication,1848,2,21,4402167,11991959,4,11,2.7241,Monday,Monday,true
+55,Christmas 2025,2025,12,25,4326208,11953917,4,11,2.7631,Thursday,Thursday,true
+55,Moon Landing,1969,7,20,4210500,12763584,4,12,3.0314,Sunday,Sunday,true
+55,End of Supported Range,2099,12,31,4613958,13437459,4,13,2.9123,Thursday,Thursday,true
+56,Leap Year Date,2024,2,29,4483125,11906250,4,11,2.6558,Thursday,Thursday,true
+56,Y2K,2000,1,1,4340000,11860583,4,11,2.7329,Saturday,Saturday,true
+56,Pre-Y2K,1999,12,31,4183625,11882291,4,11,2.8402,Friday,Friday,true
+56,Syrian Independence Day,1946,4,17,4166750,11970583,4,11,2.8729,Wednesday,Wednesday,true
+56,Bastille Day,1789,7,14,4190417,11833750,4,11,2.8240,Tuesday,Tuesday,true
+56,Communist Manifesto Publication,1848,2,21,4445583,12162375,4,12,2.7358,Monday,Monday,true
+56,Christmas 2025,2025,12,25,4285875,11895500,4,11,2.7755,Thursday,Thursday,true
+56,Moon Landing,1969,7,20,4191709,11949542,4,11,2.8508,Sunday,Sunday,true
+56,End of Supported Range,2099,12,31,4303584,11841834,4,11,2.7516,Thursday,Thursday,true
+57,Leap Year Date,2024,2,29,4376333,12171667,4,12,2.7812,Thursday,Thursday,true
+57,Y2K,2000,1,1,4446042,11959334,4,11,2.6899,Saturday,Saturday,true
+57,Pre-Y2K,1999,12,31,4610709,11957959,4,11,2.5935,Friday,Friday,true
+57,Syrian Independence Day,1946,4,17,4191416,11853833,4,11,2.8281,Wednesday,Wednesday,true
+57,Bastille Day,1789,7,14,4155333,12088917,4,12,2.9093,Tuesday,Tuesday,true
+57,Communist Manifesto Publication,1848,2,21,4783792,12703458,4,12,2.6555,Monday,Monday,true
+57,Christmas 2025,2025,12,25,4324000,12552750,4,12,2.9030,Thursday,Thursday,true
+57,Moon Landing,1969,7,20,4506584,12382792,4,12,2.7477,Sunday,Sunday,true
+57,End of Supported Range,2099,12,31,4337375,12262333,4,12,2.8271,Thursday,Thursday,true
+58,Leap Year Date,2024,2,29,4418792,11837416,4,11,2.6789,Thursday,Thursday,true
+58,Y2K,2000,1,1,4440709,11922458,4,11,2.6848,Saturday,Saturday,true
+58,Pre-Y2K,1999,12,31,4157542,12137708,4,12,2.9194,Friday,Friday,true
+58,Syrian Independence Day,1946,4,17,4177375,11989125,4,11,2.8700,Wednesday,Wednesday,true
+58,Bastille Day,1789,7,14,4169292,11898583,4,11,2.8539,Tuesday,Tuesday,true
+58,Communist Manifesto Publication,1848,2,21,4392417,12266583,4,12,2.7927,Monday,Monday,true
+58,Christmas 2025,2025,12,25,4296167,11855416,4,11,2.7595,Thursday,Thursday,true
+58,Moon Landing,1969,7,20,4166709,11939209,4,11,2.8654,Sunday,Sunday,true
+58,End of Supported Range,2099,12,31,4474834,11869291,4,11,2.6525,Thursday,Thursday,true
+59,Leap Year Date,2024,2,29,4469083,11826166,4,11,2.6462,Thursday,Thursday,true
+59,Y2K,2000,1,1,4412250,11909584,4,11,2.6992,Saturday,Saturday,true
+59,Pre-Y2K,1999,12,31,4422250,11911125,4,11,2.6935,Friday,Friday,true
+59,Syrian Independence Day,1946,4,17,4305625,11813209,4,11,2.7437,Wednesday,Wednesday,true
+59,Bastille Day,1789,7,14,4230167,11794583,4,11,2.7882,Tuesday,Tuesday,true
+59,Communist Manifesto Publication,1848,2,21,4436209,11888375,4,11,2.6799,Monday,Monday,true
+59,Christmas 2025,2025,12,25,4312000,11757375,4,11,2.7267,Thursday,Thursday,true
+59,Moon Landing,1969,7,20,4209083,11854250,4,11,2.8163,Sunday,Sunday,true
+59,End of Supported Range,2099,12,31,4320041,12297167,4,12,2.8465,Thursday,Thursday,true
+60,Leap Year Date,2024,2,29,4561958,11937250,4,11,2.6167,Thursday,Thursday,true
+60,Y2K,2000,1,1,4417500,11844958,4,11,2.6814,Saturday,Saturday,true
+60,Pre-Y2K,1999,12,31,4165792,11899583,4,11,2.8565,Friday,Friday,true
+60,Syrian Independence Day,1946,4,17,4176417,11843791,4,11,2.8359,Wednesday,Wednesday,true
+60,Bastille Day,1789,7,14,4171292,11874167,4,11,2.8466,Tuesday,Tuesday,true
+60,Communist Manifesto Publication,1848,2,21,4422125,11885250,4,11,2.6877,Monday,Monday,true
+60,Christmas 2025,2025,12,25,4287584,11865750,4,11,2.7675,Thursday,Thursday,true
+60,Moon Landing,1969,7,20,4166125,11843959,4,11,2.8429,Sunday,Sunday,true
+60,End of Supported Range,2099,12,31,4312167,11909042,4,11,2.7617,Thursday,Thursday,true
+61,Leap Year Date,2024,2,29,4378208,12064917,4,12,2.7557,Thursday,Thursday,true
+61,Y2K,2000,1,1,4412959,11963875,4,11,2.7111,Saturday,Saturday,true
+61,Pre-Y2K,1999,12,31,4170208,11841833,4,11,2.8396,Friday,Friday,true
+61,Syrian Independence Day,1946,4,17,4535750,11950709,4,11,2.6348,Wednesday,Wednesday,true
+61,Bastille Day,1789,7,14,4210917,11836834,4,11,2.8110,Tuesday,Tuesday,true
+61,Communist Manifesto Publication,1848,2,21,4396125,11866500,4,11,2.6993,Monday,Monday,true
+61,Christmas 2025,2025,12,25,4288875,11817541,4,11,2.7554,Thursday,Thursday,true
+61,Moon Landing,1969,7,20,4185583,11865000,4,11,2.8347,Sunday,Sunday,true
+61,End of Supported Range,2099,12,31,4289167,11825333,4,11,2.7570,Thursday,Thursday,true
+62,Leap Year Date,2024,2,29,4385000,11971875,4,11,2.7302,Thursday,Thursday,true
+62,Y2K,2000,1,1,4382791,12151958,4,12,2.7727,Saturday,Saturday,true
+62,Pre-Y2K,1999,12,31,4199334,11898375,4,11,2.8334,Friday,Friday,true
+62,Syrian Independence Day,1946,4,17,4302750,12017416,4,12,2.7930,Wednesday,Wednesday,true
+62,Bastille Day,1789,7,14,4148584,11908500,4,11,2.8705,Tuesday,Tuesday,true
+62,Communist Manifesto Publication,1848,2,21,4426333,12444708,4,12,2.8115,Monday,Monday,true
+62,Christmas 2025,2025,12,25,4402667,12224084,4,12,2.7765,Thursday,Thursday,true
+62,Moon Landing,1969,7,20,4179833,11966667,4,11,2.8630,Sunday,Sunday,true
+62,End of Supported Range,2099,12,31,4330375,11829750,4,11,2.7318,Thursday,Thursday,true
+63,Leap Year Date,2024,2,29,4375750,11864791,4,11,2.7115,Thursday,Thursday,true
+63,Y2K,2000,1,1,4338875,11921250,4,11,2.7475,Saturday,Saturday,true
+63,Pre-Y2K,1999,12,31,4185541,12002750,4,12,2.8677,Friday,Friday,true
+63,Syrian Independence Day,1946,4,17,4269292,11909333,4,11,2.7895,Wednesday,Wednesday,true
+63,Bastille Day,1789,7,14,4237541,11876458,4,11,2.8027,Tuesday,Tuesday,true
+63,Communist Manifesto Publication,1848,2,21,4428000,11765500,4,11,2.6571,Monday,Monday,true
+63,Christmas 2025,2025,12,25,4356875,11849625,4,11,2.7198,Thursday,Thursday,true
+63,Moon Landing,1969,7,20,4199708,11852875,4,11,2.8223,Sunday,Sunday,true
+63,End of Supported Range,2099,12,31,4336000,11809875,4,11,2.7237,Thursday,Thursday,true
+64,Leap Year Date,2024,2,29,4411625,12110750,4,12,2.7452,Thursday,Thursday,true
+64,Y2K,2000,1,1,4437584,11863000,4,11,2.6733,Saturday,Saturday,true
+64,Pre-Y2K,1999,12,31,4191083,11832417,4,11,2.8232,Friday,Friday,true
+64,Syrian Independence Day,1946,4,17,4208292,11916334,4,11,2.8316,Wednesday,Wednesday,true
+64,Bastille Day,1789,7,14,4148416,11943459,4,11,2.8790,Tuesday,Tuesday,true
+64,Communist Manifesto Publication,1848,2,21,4434667,11853083,4,11,2.6728,Monday,Monday,true
+64,Christmas 2025,2025,12,25,4283542,11870125,4,11,2.7711,Thursday,Thursday,true
+64,Moon Landing,1969,7,20,4203500,11870625,4,11,2.8240,Sunday,Sunday,true
+64,End of Supported Range,2099,12,31,4280125,11810958,4,11,2.7595,Thursday,Thursday,true
+65,Leap Year Date,2024,2,29,4388125,11900042,4,11,2.7119,Thursday,Thursday,true
+65,Y2K,2000,1,1,4339500,11911791,4,11,2.7450,Saturday,Saturday,true
+65,Pre-Y2K,1999,12,31,4197875,11848708,4,11,2.8225,Friday,Friday,true
+65,Syrian Independence Day,1946,4,17,4190667,11808750,4,11,2.8179,Wednesday,Wednesday,true
+65,Bastille Day,1789,7,14,4197291,12492459,4,12,2.9763,Tuesday,Tuesday,true
+65,Communist Manifesto Publication,1848,2,21,4428209,11866542,4,11,2.6798,Monday,Monday,true
+65,Christmas 2025,2025,12,25,4389583,11845167,4,11,2.6985,Thursday,Thursday,true
+65,Moon Landing,1969,7,20,4231458,11807041,4,11,2.7903,Sunday,Sunday,true
+65,End of Supported Range,2099,12,31,4346166,11880042,4,11,2.7335,Thursday,Thursday,true
+66,Leap Year Date,2024,2,29,4391916,12384708,4,12,2.8199,Thursday,Thursday,true
+66,Y2K,2000,1,1,4335000,11986875,4,11,2.7651,Saturday,Saturday,true
+66,Pre-Y2K,1999,12,31,4171709,11882959,4,11,2.8485,Friday,Friday,true
+66,Syrian Independence Day,1946,4,17,4208416,11873083,4,11,2.8213,Wednesday,Wednesday,true
+66,Bastille Day,1789,7,14,4150792,12026459,4,12,2.8974,Tuesday,Tuesday,true
+66,Communist Manifesto Publication,1848,2,21,4403417,12207208,4,12,2.7722,Monday,Monday,true
+66,Christmas 2025,2025,12,25,4283125,11914167,4,11,2.7817,Thursday,Thursday,true
+66,Moon Landing,1969,7,20,4158334,12282375,4,12,2.9537,Sunday,Sunday,true
+66,End of Supported Range,2099,12,31,4278917,11927709,4,11,2.7876,Thursday,Thursday,true
+67,Leap Year Date,2024,2,29,4392084,11917666,4,11,2.7134,Thursday,Thursday,true
+67,Y2K,2000,1,1,4339750,11893875,4,11,2.7407,Saturday,Saturday,true
+67,Pre-Y2K,1999,12,31,4159042,12032666,4,12,2.8931,Friday,Friday,true
+67,Syrian Independence Day,1946,4,17,4206459,11867167,4,11,2.8212,Wednesday,Wednesday,true
+67,Bastille Day,1789,7,14,4180917,11874667,4,11,2.8402,Tuesday,Tuesday,true
+67,Communist Manifesto Publication,1848,2,21,4461625,11859041,4,11,2.6580,Monday,Monday,true
+67,Christmas 2025,2025,12,25,4403167,11923000,4,11,2.7078,Thursday,Thursday,true
+67,Moon Landing,1969,7,20,4322542,11938959,4,11,2.7620,Sunday,Sunday,true
+67,End of Supported Range,2099,12,31,4353000,11849083,4,11,2.7220,Thursday,Thursday,true
+68,Leap Year Date,2024,2,29,4407917,11827041,4,11,2.6831,Thursday,Thursday,true
+68,Y2K,2000,1,1,4392792,12076833,4,12,2.7492,Saturday,Saturday,true
+68,Pre-Y2K,1999,12,31,4462375,12002459,4,12,2.6897,Friday,Friday,true
+68,Syrian Independence Day,1946,4,17,4243459,11825208,4,11,2.7867,Wednesday,Wednesday,true
+68,Bastille Day,1789,7,14,4215500,11834916,4,11,2.8075,Tuesday,Tuesday,true
+68,Communist Manifesto Publication,1848,2,21,4463500,11790542,4,11,2.6415,Monday,Monday,true
+68,Christmas 2025,2025,12,25,4321917,12070792,4,12,2.7929,Thursday,Thursday,true
+68,Moon Landing,1969,7,20,4188916,11978375,4,11,2.8595,Sunday,Sunday,true
+68,End of Supported Range,2099,12,31,4294125,12089041,4,12,2.8153,Thursday,Thursday,true
+69,Leap Year Date,2024,2,29,4414458,11945667,4,11,2.7060,Thursday,Thursday,true
+69,Y2K,2000,1,1,4353250,12075166,4,12,2.7738,Saturday,Saturday,true
+69,Pre-Y2K,1999,12,31,4235375,11850292,4,11,2.7979,Friday,Friday,true
+69,Syrian Independence Day,1946,4,17,4238625,11904167,4,11,2.8085,Wednesday,Wednesday,true
+69,Bastille Day,1789,7,14,4179667,12428917,4,12,2.9737,Tuesday,Tuesday,true
+69,Communist Manifesto Publication,1848,2,21,4403125,12417958,4,12,2.8203,Monday,Monday,true
+69,Christmas 2025,2025,12,25,4285584,11884459,4,11,2.7731,Thursday,Thursday,true
+69,Moon Landing,1969,7,20,4199167,11862417,4,11,2.8249,Sunday,Sunday,true
+69,End of Supported Range,2099,12,31,4335625,12102500,4,12,2.7914,Thursday,Thursday,true
+70,Leap Year Date,2024,2,29,4431542,11909375,4,11,2.6874,Thursday,Thursday,true
+70,Y2K,2000,1,1,4392500,11893416,4,11,2.7077,Saturday,Saturday,true
+70,Pre-Y2K,1999,12,31,4188666,11860833,4,11,2.8316,Friday,Friday,true
+70,Syrian Independence Day,1946,4,17,4177709,11897042,4,11,2.8477,Wednesday,Wednesday,true
+70,Bastille Day,1789,7,14,4149917,11979750,4,11,2.8867,Tuesday,Tuesday,true
+70,Communist Manifesto Publication,1848,2,21,4485333,11961916,4,11,2.6669,Monday,Monday,true
+70,Christmas 2025,2025,12,25,4301875,12098667,4,12,2.8124,Thursday,Thursday,true
+70,Moon Landing,1969,7,20,4433625,12202750,4,12,2.7523,Sunday,Sunday,true
+70,End of Supported Range,2099,12,31,4418333,12638833,4,12,2.8605,Thursday,Thursday,true
+71,Leap Year Date,2024,2,29,4436542,12146250,4,12,2.7378,Thursday,Thursday,true
+71,Y2K,2000,1,1,4347084,11942084,4,11,2.7471,Saturday,Saturday,true
+71,Pre-Y2K,1999,12,31,4158708,11929833,4,11,2.8686,Friday,Friday,true
+71,Syrian Independence Day,1946,4,17,4168625,11907667,4,11,2.8565,Wednesday,Wednesday,true
+71,Bastille Day,1789,7,14,4147417,11903166,4,11,2.8700,Tuesday,Tuesday,true
+71,Communist Manifesto Publication,1848,2,21,4423166,11956917,4,11,2.7032,Monday,Monday,true
+71,Christmas 2025,2025,12,25,4265792,11932459,4,11,2.7972,Thursday,Thursday,true
+71,Moon Landing,1969,7,20,4209333,11944875,4,11,2.8377,Sunday,Sunday,true
+71,End of Supported Range,2099,12,31,4295750,12203792,4,12,2.8409,Thursday,Thursday,true
+72,Leap Year Date,2024,2,29,4677666,12698625,4,12,2.7147,Thursday,Thursday,true
+72,Y2K,2000,1,1,4403041,12546708,4,12,2.8496,Saturday,Saturday,true
+72,Pre-Y2K,1999,12,31,4561667,12583291,4,12,2.7585,Friday,Friday,true
+72,Syrian Independence Day,1946,4,17,4589916,12634875,4,12,2.7527,Wednesday,Wednesday,true
+72,Bastille Day,1789,7,14,4381083,12091333,4,12,2.7599,Tuesday,Tuesday,true
+72,Communist Manifesto Publication,1848,2,21,4542500,11924875,4,11,2.6252,Monday,Monday,true
+72,Christmas 2025,2025,12,25,4364375,12384666,4,12,2.8377,Thursday,Thursday,true
+72,Moon Landing,1969,7,20,4318500,12679875,4,12,2.9362,Sunday,Sunday,true
+72,End of Supported Range,2099,12,31,4580791,12378250,4,12,2.7022,Thursday,Thursday,true
+73,Leap Year Date,2024,2,29,4769291,12665041,4,12,2.6555,Thursday,Thursday,true
+73,Y2K,2000,1,1,4495584,12280542,4,12,2.7317,Saturday,Saturday,true
+73,Pre-Y2K,1999,12,31,4301458,13383208,4,13,3.1113,Friday,Friday,true
+73,Syrian Independence Day,1946,4,17,4409833,13229250,4,13,2.9999,Wednesday,Wednesday,true
+73,Bastille Day,1789,7,14,4397625,12821542,4,12,2.9156,Tuesday,Tuesday,true
+73,Communist Manifesto Publication,1848,2,21,4557167,12304459,4,12,2.7000,Monday,Monday,true
+73,Christmas 2025,2025,12,25,4804458,12155916,4,12,2.5301,Thursday,Thursday,true
+73,Moon Landing,1969,7,20,4154875,11908000,4,11,2.8660,Sunday,Sunday,true
+73,End of Supported Range,2099,12,31,4287666,12135292,4,12,2.8303,Thursday,Thursday,true
+74,Leap Year Date,2024,2,29,4403583,11945458,4,11,2.7127,Thursday,Thursday,true
+74,Y2K,2000,1,1,4358625,11894667,4,11,2.7290,Saturday,Saturday,true
+74,Pre-Y2K,1999,12,31,4190542,12063750,4,12,2.8788,Friday,Friday,true
+74,Syrian Independence Day,1946,4,17,4186500,12224375,4,12,2.9200,Wednesday,Wednesday,true
+74,Bastille Day,1789,7,14,4161708,12000750,4,12,2.8836,Tuesday,Tuesday,true
+74,Communist Manifesto Publication,1848,2,21,4391750,11960292,4,11,2.7234,Monday,Monday,true
+74,Christmas 2025,2025,12,25,4278542,11850458,4,11,2.7697,Thursday,Thursday,true
+74,Moon Landing,1969,7,20,4159291,11898125,4,11,2.8606,Sunday,Sunday,true
+74,End of Supported Range,2099,12,31,4266333,11882708,4,11,2.7852,Thursday,Thursday,true
+75,Leap Year Date,2024,2,29,4710125,12006958,4,12,2.5492,Thursday,Thursday,true
+75,Y2K,2000,1,1,4339667,11896875,4,11,2.7414,Saturday,Saturday,true
+75,Pre-Y2K,1999,12,31,4159000,11934083,4,11,2.8695,Friday,Friday,true
+75,Syrian Independence Day,1946,4,17,4159209,11928791,4,11,2.8680,Wednesday,Wednesday,true
+75,Bastille Day,1789,7,14,4194584,14805833,4,14,3.5298,Tuesday,Tuesday,true
+75,Communist Manifesto Publication,1848,2,21,43448833,19914625,43,19,0.4583,Monday,Monday,true
+75,Christmas 2025,2025,12,25,4300917,11847125,4,11,2.7546,Thursday,Thursday,true
+75,Moon Landing,1969,7,20,4183542,12385791,4,12,2.9606,Sunday,Sunday,true
+75,End of Supported Range,2099,12,31,4376666,11982750,4,11,2.7379,Thursday,Thursday,true
+76,Leap Year Date,2024,2,29,4361167,12379958,4,12,2.8387,Thursday,Thursday,true
+76,Y2K,2000,1,1,4405125,11862917,4,11,2.6930,Saturday,Saturday,true
+76,Pre-Y2K,1999,12,31,4165958,11877667,4,11,2.8511,Friday,Friday,true
+76,Syrian Independence Day,1946,4,17,4238125,11945250,4,11,2.8185,Wednesday,Wednesday,true
+76,Bastille Day,1789,7,14,4209292,11901833,4,11,2.8275,Tuesday,Tuesday,true
+76,Communist Manifesto Publication,1848,2,21,4501042,11963875,4,11,2.6580,Monday,Monday,true
+76,Christmas 2025,2025,12,25,4482833,11851916,4,11,2.6438,Thursday,Thursday,true
+76,Moon Landing,1969,7,20,4236625,11802250,4,11,2.7858,Sunday,Sunday,true
+76,End of Supported Range,2099,12,31,4442875,11883208,4,11,2.6747,Thursday,Thursday,true
+77,Leap Year Date,2024,2,29,4497041,12057666,4,12,2.6812,Thursday,Thursday,true
+77,Y2K,2000,1,1,4403917,11880542,4,11,2.6977,Saturday,Saturday,true
+77,Pre-Y2K,1999,12,31,4311125,11911958,4,11,2.7631,Friday,Friday,true
+77,Syrian Independence Day,1946,4,17,4246250,12136667,4,12,2.8582,Wednesday,Wednesday,true
+77,Bastille Day,1789,7,14,4259958,11979417,4,11,2.8121,Tuesday,Tuesday,true
+77,Communist Manifesto Publication,1848,2,21,4473959,11932291,4,11,2.6671,Monday,Monday,true
+77,Christmas 2025,2025,12,25,4355750,12003083,4,12,2.7557,Thursday,Thursday,true
+77,Moon Landing,1969,7,20,4198458,12060917,4,12,2.8727,Sunday,Sunday,true
+77,End of Supported Range,2099,12,31,4315166,11987542,4,11,2.7780,Thursday,Thursday,true
+78,Leap Year Date,2024,2,29,4450667,11927916,4,11,2.6800,Thursday,Thursday,true
+78,Y2K,2000,1,1,4405208,11854292,4,11,2.6910,Saturday,Saturday,true
+78,Pre-Y2K,1999,12,31,4204250,11885750,4,11,2.8271,Friday,Friday,true
+78,Syrian Independence Day,1946,4,17,4188417,11904791,4,11,2.8423,Wednesday,Wednesday,true
+78,Bastille Day,1789,7,14,4172625,12038500,4,12,2.8851,Tuesday,Tuesday,true
+78,Communist Manifesto Publication,1848,2,21,4467791,11888125,4,11,2.6609,Monday,Monday,true
+78,Christmas 2025,2025,12,25,4284875,11828875,4,11,2.7606,Thursday,Thursday,true
+78,Moon Landing,1969,7,20,4485208,12548458,4,12,2.7977,Sunday,Sunday,true
+78,End of Supported Range,2099,12,31,4370334,11986375,4,11,2.7427,Thursday,Thursday,true
+79,Leap Year Date,2024,2,29,4518250,11863750,4,11,2.6257,Thursday,Thursday,true
+79,Y2K,2000,1,1,4403667,11877500,4,11,2.6972,Saturday,Saturday,true
+79,Pre-Y2K,1999,12,31,4208042,12322084,4,12,2.9282,Friday,Friday,true
+79,Syrian Independence Day,1946,4,17,4178375,12034334,4,12,2.8801,Wednesday,Wednesday,true
+79,Bastille Day,1789,7,14,4274333,11901708,4,11,2.7845,Tuesday,Tuesday,true
+79,Communist Manifesto Publication,1848,2,21,4416959,11855834,4,11,2.6842,Monday,Monday,true
+79,Christmas 2025,2025,12,25,4283292,11846209,4,11,2.7657,Thursday,Thursday,true
+79,Moon Landing,1969,7,20,4232042,11894417,4,11,2.8106,Sunday,Sunday,true
+79,End of Supported Range,2099,12,31,4350333,12103292,4,12,2.7822,Thursday,Thursday,true
+80,Leap Year Date,2024,2,29,4381750,11928417,4,11,2.7223,Thursday,Thursday,true
+80,Y2K,2000,1,1,4404583,12271084,4,12,2.7860,Saturday,Saturday,true
+80,Pre-Y2K,1999,12,31,4201875,11915667,4,11,2.8358,Friday,Friday,true
+80,Syrian Independence Day,1946,4,17,4155625,11884000,4,11,2.8597,Wednesday,Wednesday,true
+80,Bastille Day,1789,7,14,4143166,11900709,4,11,2.8724,Tuesday,Tuesday,true
+80,Communist Manifesto Publication,1848,2,21,4430917,11989791,4,11,2.7059,Monday,Monday,true
+80,Christmas 2025,2025,12,25,4262625,11908416,4,11,2.7937,Thursday,Thursday,true
+80,Moon Landing,1969,7,20,4155250,11922250,4,11,2.8692,Sunday,Sunday,true
+80,End of Supported Range,2099,12,31,4278042,11906959,4,11,2.7833,Thursday,Thursday,true
+81,Leap Year Date,2024,2,29,4373334,11997958,4,11,2.7434,Thursday,Thursday,true
+81,Y2K,2000,1,1,4455625,12051583,4,12,2.7048,Saturday,Saturday,true
+81,Pre-Y2K,1999,12,31,4610875,11812708,4,11,2.5619,Friday,Friday,true
+81,Syrian Independence Day,1946,4,17,4197667,11847208,4,11,2.8223,Wednesday,Wednesday,true
+81,Bastille Day,1789,7,14,4180542,12165917,4,12,2.9101,Tuesday,Tuesday,true
+81,Communist Manifesto Publication,1848,2,21,4549000,11918917,4,11,2.6201,Monday,Monday,true
+81,Christmas 2025,2025,12,25,4291334,11878667,4,11,2.7681,Thursday,Thursday,true
+81,Moon Landing,1969,7,20,4215708,11807583,4,11,2.8009,Sunday,Sunday,true
+81,End of Supported Range,2099,12,31,4357041,11858042,4,11,2.7216,Thursday,Thursday,true
+82,Leap Year Date,2024,2,29,4532000,11833000,4,11,2.6110,Thursday,Thursday,true
+82,Y2K,2000,1,1,4424666,12023334,4,12,2.7173,Saturday,Saturday,true
+82,Pre-Y2K,1999,12,31,4341792,11830416,4,11,2.7248,Friday,Friday,true
+82,Syrian Independence Day,1946,4,17,4247750,11860500,4,11,2.7922,Wednesday,Wednesday,true
+82,Bastille Day,1789,7,14,4176417,11925667,4,11,2.8555,Tuesday,Tuesday,true
+82,Communist Manifesto Publication,1848,2,21,4546333,11905125,4,11,2.6186,Monday,Monday,true
+82,Christmas 2025,2025,12,25,4488417,12206500,4,12,2.7196,Thursday,Thursday,true
+82,Moon Landing,1969,7,20,4192500,11999708,4,11,2.8622,Sunday,Sunday,true
+82,End of Supported Range,2099,12,31,4509500,12005208,4,12,2.6622,Thursday,Thursday,true
+83,Leap Year Date,2024,2,29,4452916,11799666,4,11,2.6499,Thursday,Thursday,true
+83,Y2K,2000,1,1,4368583,11882416,4,11,2.7200,Saturday,Saturday,true
+83,Pre-Y2K,1999,12,31,4206583,12098833,4,12,2.8762,Friday,Friday,true
+83,Syrian Independence Day,1946,4,17,4273500,11872083,4,11,2.7781,Wednesday,Wednesday,true
+83,Bastille Day,1789,7,14,4180000,11884250,4,11,2.8431,Tuesday,Tuesday,true
+83,Communist Manifesto Publication,1848,2,21,4461083,11885000,4,11,2.6642,Monday,Monday,true
+83,Christmas 2025,2025,12,25,4336667,11899542,4,11,2.7439,Thursday,Thursday,true
+83,Moon Landing,1969,7,20,4194875,11902542,4,11,2.8374,Sunday,Sunday,true
+83,End of Supported Range,2099,12,31,4365916,11968334,4,11,2.7413,Thursday,Thursday,true
+84,Leap Year Date,2024,2,29,4400166,11854417,4,11,2.6941,Thursday,Thursday,true
+84,Y2K,2000,1,1,4464625,11869375,4,11,2.6585,Saturday,Saturday,true
+84,Pre-Y2K,1999,12,31,4189500,12233083,4,12,2.9199,Friday,Friday,true
+84,Syrian Independence Day,1946,4,17,4261792,12394958,4,12,2.9084,Wednesday,Wednesday,true
+84,Bastille Day,1789,7,14,4259250,12059292,4,12,2.8313,Tuesday,Tuesday,true
+84,Communist Manifesto Publication,1848,2,21,4436958,11849667,4,11,2.6707,Monday,Monday,true
+84,Christmas 2025,2025,12,25,4326833,11920250,4,11,2.7550,Thursday,Thursday,true
+84,Moon Landing,1969,7,20,4172709,11965416,4,11,2.8675,Sunday,Sunday,true
+84,End of Supported Range,2099,12,31,4276042,11912291,4,11,2.7858,Thursday,Thursday,true
+85,Leap Year Date,2024,2,29,4380750,11860458,4,11,2.7074,Thursday,Thursday,true
+85,Y2K,2000,1,1,4348750,11923667,4,11,2.7419,Saturday,Saturday,true
+85,Pre-Y2K,1999,12,31,4149500,11993791,4,11,2.8904,Friday,Friday,true
+85,Syrian Independence Day,1946,4,17,4163875,11883000,4,11,2.8538,Wednesday,Wednesday,true
+85,Bastille Day,1789,7,14,4160667,12226708,4,12,2.9386,Tuesday,Tuesday,true
+85,Communist Manifesto Publication,1848,2,21,4396125,12162833,4,12,2.7667,Monday,Monday,true
+85,Christmas 2025,2025,12,25,4450125,11892541,4,11,2.6724,Thursday,Thursday,true
+85,Moon Landing,1969,7,20,4163792,11927375,4,11,2.8645,Sunday,Sunday,true
+85,End of Supported Range,2099,12,31,4293375,12081708,4,12,2.8140,Thursday,Thursday,true
+86,Leap Year Date,2024,2,29,4707250,13579834,4,13,2.8849,Thursday,Thursday,true
+86,Y2K,2000,1,1,4515791,11931500,4,11,2.6422,Saturday,Saturday,true
+86,Pre-Y2K,1999,12,31,4156750,11933166,4,11,2.8708,Friday,Friday,true
+86,Syrian Independence Day,1946,4,17,4237791,12052167,4,12,2.8440,Wednesday,Wednesday,true
+86,Bastille Day,1789,7,14,4245375,11834500,4,11,2.7876,Tuesday,Tuesday,true
+86,Communist Manifesto Publication,1848,2,21,4407917,12173917,4,12,2.7618,Monday,Monday,true
+86,Christmas 2025,2025,12,25,4395583,12024083,4,12,2.7355,Thursday,Thursday,true
+86,Moon Landing,1969,7,20,4334625,11764917,4,11,2.7142,Sunday,Sunday,true
+86,End of Supported Range,2099,12,31,4316708,11949375,4,11,2.7682,Thursday,Thursday,true
+87,Leap Year Date,2024,2,29,4694709,12020500,4,12,2.5604,Thursday,Thursday,true
+87,Y2K,2000,1,1,4460125,11777500,4,11,2.6406,Saturday,Saturday,true
+87,Pre-Y2K,1999,12,31,4249875,11883042,4,11,2.7961,Friday,Friday,true
+87,Syrian Independence Day,1946,4,17,4217416,11862584,4,11,2.8128,Wednesday,Wednesday,true
+87,Bastille Day,1789,7,14,4222459,11871291,4,11,2.8115,Tuesday,Tuesday,true
+87,Communist Manifesto Publication,1848,2,21,4521417,11862041,4,11,2.6235,Monday,Monday,true
+87,Christmas 2025,2025,12,25,4319667,12002791,4,12,2.7786,Thursday,Thursday,true
+87,Moon Landing,1969,7,20,4282416,11856875,4,11,2.7687,Sunday,Sunday,true
+87,End of Supported Range,2099,12,31,4382250,11899959,4,11,2.7155,Thursday,Thursday,true
+88,Leap Year Date,2024,2,29,4363250,11943875,4,11,2.7374,Thursday,Thursday,true
+88,Y2K,2000,1,1,4379000,11825709,4,11,2.7006,Saturday,Saturday,true
+88,Pre-Y2K,1999,12,31,4215750,11878084,4,11,2.8175,Friday,Friday,true
+88,Syrian Independence Day,1946,4,17,4189584,12182833,4,12,2.9079,Wednesday,Wednesday,true
+88,Bastille Day,1789,7,14,4182291,11812333,4,11,2.8244,Tuesday,Tuesday,true
+88,Communist Manifesto Publication,1848,2,21,4431292,11867000,4,11,2.6780,Monday,Monday,true
+88,Christmas 2025,2025,12,25,4305916,11892000,4,11,2.7618,Thursday,Thursday,true
+88,Moon Landing,1969,7,20,4199542,12135834,4,12,2.8898,Sunday,Sunday,true
+88,End of Supported Range,2099,12,31,4311834,11945375,4,11,2.7704,Thursday,Thursday,true
+89,Leap Year Date,2024,2,29,4380958,11944542,4,11,2.7265,Thursday,Thursday,true
+89,Y2K,2000,1,1,4381542,11843875,4,11,2.7031,Saturday,Saturday,true
+89,Pre-Y2K,1999,12,31,4205209,11884125,4,11,2.8260,Friday,Friday,true
+89,Syrian Independence Day,1946,4,17,4153292,11987750,4,11,2.8863,Wednesday,Wednesday,true
+89,Bastille Day,1789,7,14,4181875,12222292,4,12,2.9227,Tuesday,Tuesday,true
+89,Communist Manifesto Publication,1848,2,21,4385833,11992083,4,11,2.7343,Monday,Monday,true
+89,Christmas 2025,2025,12,25,4277416,12163708,4,12,2.8437,Thursday,Thursday,true
+89,Moon Landing,1969,7,20,4317459,11850084,4,11,2.7447,Sunday,Sunday,true
+89,End of Supported Range,2099,12,31,4274834,12554125,4,12,2.9368,Thursday,Thursday,true
+90,Leap Year Date,2024,2,29,4464500,11961291,4,11,2.6792,Thursday,Thursday,true
+90,Y2K,2000,1,1,4365917,11881791,4,11,2.7215,Saturday,Saturday,true
+90,Pre-Y2K,1999,12,31,4203292,11885042,4,11,2.8276,Friday,Friday,true
+90,Syrian Independence Day,1946,4,17,4217458,11894542,4,11,2.8203,Wednesday,Wednesday,true
+90,Bastille Day,1789,7,14,4186375,11914917,4,11,2.8461,Tuesday,Tuesday,true
+90,Communist Manifesto Publication,1848,2,21,4433500,11919208,4,11,2.6884,Monday,Monday,true
+90,Christmas 2025,2025,12,25,4351291,11969750,4,11,2.7509,Thursday,Thursday,true
+90,Moon Landing,1969,7,20,4159083,11895208,4,11,2.8601,Sunday,Sunday,true
+90,End of Supported Range,2099,12,31,4281125,11895500,4,11,2.7786,Thursday,Thursday,true
+91,Leap Year Date,2024,2,29,4389125,12121833,4,12,2.7618,Thursday,Thursday,true
+91,Y2K,2000,1,1,4372875,12268000,4,12,2.8055,Saturday,Saturday,true
+91,Pre-Y2K,1999,12,31,4195375,11880542,4,11,2.8318,Friday,Friday,true
+91,Syrian Independence Day,1946,4,17,4173333,11860250,4,11,2.8419,Wednesday,Wednesday,true
+91,Bastille Day,1789,7,14,4183666,11838792,4,11,2.8298,Tuesday,Tuesday,true
+91,Communist Manifesto Publication,1848,2,21,4429292,11851583,4,11,2.6757,Monday,Monday,true
+91,Christmas 2025,2025,12,25,4299917,11942125,4,11,2.7773,Thursday,Thursday,true
+91,Moon Landing,1969,7,20,4200500,11890542,4,11,2.8307,Sunday,Sunday,true
+91,End of Supported Range,2099,12,31,4303208,11803417,4,11,2.7429,Thursday,Thursday,true
+92,Leap Year Date,2024,2,29,4426292,11840958,4,11,2.6751,Thursday,Thursday,true
+92,Y2K,2000,1,1,4453250,11998917,4,11,2.6944,Saturday,Saturday,true
+92,Pre-Y2K,1999,12,31,4332667,11878750,4,11,2.7417,Friday,Friday,true
+92,Syrian Independence Day,1946,4,17,4286042,11873666,4,11,2.7703,Wednesday,Wednesday,true
+92,Bastille Day,1789,7,14,4149667,12239750,4,12,2.9496,Tuesday,Tuesday,true
+92,Communist Manifesto Publication,1848,2,21,4417708,12008042,4,12,2.7182,Monday,Monday,true
+92,Christmas 2025,2025,12,25,4324334,11863208,4,11,2.7434,Thursday,Thursday,true
+92,Moon Landing,1969,7,20,4184167,11856208,4,11,2.8336,Sunday,Sunday,true
+92,End of Supported Range,2099,12,31,4328875,12221708,4,12,2.8233,Thursday,Thursday,true
+93,Leap Year Date,2024,2,29,4376541,11985167,4,11,2.7385,Thursday,Thursday,true
+93,Y2K,2000,1,1,4364292,11845834,4,11,2.7143,Saturday,Saturday,true
+93,Pre-Y2K,1999,12,31,4173167,12115958,4,12,2.9033,Friday,Friday,true
+93,Syrian Independence Day,1946,4,17,4149083,11981958,4,11,2.8879,Wednesday,Wednesday,true
+93,Bastille Day,1789,7,14,4155209,11943250,4,11,2.8743,Tuesday,Tuesday,true
+93,Communist Manifesto Publication,1848,2,21,4455750,11830291,4,11,2.6551,Monday,Monday,true
+93,Christmas 2025,2025,12,25,4284042,11845833,4,11,2.7651,Thursday,Thursday,true
+93,Moon Landing,1969,7,20,4166417,11822417,4,11,2.8376,Sunday,Sunday,true
+93,End of Supported Range,2099,12,31,4597417,12054542,4,12,2.6220,Thursday,Thursday,true
+94,Leap Year Date,2024,2,29,4381583,11848208,4,11,2.7041,Thursday,Thursday,true
+94,Y2K,2000,1,1,4357291,11846042,4,11,2.7187,Saturday,Saturday,true
+94,Pre-Y2K,1999,12,31,4195458,11839708,4,11,2.8220,Friday,Friday,true
+94,Syrian Independence Day,1946,4,17,4193167,12384958,4,12,2.9536,Wednesday,Wednesday,true
+94,Bastille Day,1789,7,14,4155750,11972459,4,11,2.8809,Tuesday,Tuesday,true
+94,Communist Manifesto Publication,1848,2,21,4424083,11869167,4,11,2.6829,Monday,Monday,true
+94,Christmas 2025,2025,12,25,4274042,11786375,4,11,2.7577,Thursday,Thursday,true
+94,Moon Landing,1969,7,20,4195625,11856625,4,11,2.8259,Sunday,Sunday,true
+94,End of Supported Range,2099,12,31,4365542,11854459,4,11,2.7155,Thursday,Thursday,true
+95,Leap Year Date,2024,2,29,4380500,11955791,4,11,2.7293,Thursday,Thursday,true
+95,Y2K,2000,1,1,4347750,11815083,4,11,2.7175,Saturday,Saturday,true
+95,Pre-Y2K,1999,12,31,4148042,12262333,4,12,2.9562,Friday,Friday,true
+95,Syrian Independence Day,1946,4,17,4186416,11854000,4,11,2.8315,Wednesday,Wednesday,true
+95,Bastille Day,1789,7,14,4190708,12377584,4,12,2.9536,Tuesday,Tuesday,true
+95,Communist Manifesto Publication,1848,2,21,4567833,11853542,4,11,2.5950,Monday,Monday,true
+95,Christmas 2025,2025,12,25,4282041,11878417,4,11,2.7740,Thursday,Thursday,true
+95,Moon Landing,1969,7,20,4212166,11843084,4,11,2.8116,Sunday,Sunday,true
+95,End of Supported Range,2099,12,31,4389125,11807208,4,11,2.6901,Thursday,Thursday,true
+96,Leap Year Date,2024,2,29,4432833,11799000,4,11,2.6617,Thursday,Thursday,true
+96,Y2K,2000,1,1,4423917,11793458,4,11,2.6658,Saturday,Saturday,true
+96,Pre-Y2K,1999,12,31,4228958,11940333,4,11,2.8235,Friday,Friday,true
+96,Syrian Independence Day,1946,4,17,4616167,11903459,4,11,2.5786,Wednesday,Wednesday,true
+96,Bastille Day,1789,7,14,4305959,11826167,4,11,2.7465,Tuesday,Tuesday,true
+96,Communist Manifesto Publication,1848,2,21,4485042,12211334,4,12,2.7227,Monday,Monday,true
+96,Christmas 2025,2025,12,25,4489542,11875000,4,11,2.6450,Thursday,Thursday,true
+96,Moon Landing,1969,7,20,4234959,11834000,4,11,2.7944,Sunday,Sunday,true
+96,End of Supported Range,2099,12,31,4445959,11770500,4,11,2.6475,Thursday,Thursday,true
+97,Leap Year Date,2024,2,29,4404583,11758625,4,11,2.6696,Thursday,Thursday,true
+97,Y2K,2000,1,1,4386625,11873209,4,11,2.7067,Saturday,Saturday,true
+97,Pre-Y2K,1999,12,31,4188375,11935958,4,11,2.8498,Friday,Friday,true
+97,Syrian Independence Day,1946,4,17,4177042,11873791,4,11,2.8426,Wednesday,Wednesday,true
+97,Bastille Day,1789,7,14,4140458,11800750,4,11,2.8501,Tuesday,Tuesday,true
+97,Communist Manifesto Publication,1848,2,21,4534958,11879084,4,11,2.6194,Monday,Monday,true
+97,Christmas 2025,2025,12,25,4286833,12158792,4,12,2.8363,Thursday,Thursday,true
+97,Moon Landing,1969,7,20,4213000,11872666,4,11,2.8181,Sunday,Sunday,true
+97,End of Supported Range,2099,12,31,4278917,11823583,4,11,2.7632,Thursday,Thursday,true
+98,Leap Year Date,2024,2,29,4650000,11948292,4,11,2.5695,Thursday,Thursday,true
+98,Y2K,2000,1,1,4361458,11811542,4,11,2.7082,Saturday,Saturday,true
+98,Pre-Y2K,1999,12,31,4207708,11806292,4,11,2.8059,Friday,Friday,true
+98,Syrian Independence Day,1946,4,17,4239000,11844875,4,11,2.7943,Wednesday,Wednesday,true
+98,Bastille Day,1789,7,14,4178375,11827042,4,11,2.8305,Tuesday,Tuesday,true
+98,Communist Manifesto Publication,1848,2,21,4437708,11831167,4,11,2.6661,Monday,Monday,true
+98,Christmas 2025,2025,12,25,4321541,11834625,4,11,2.7385,Thursday,Thursday,true
+98,Moon Landing,1969,7,20,4169833,12115417,4,12,2.9055,Sunday,Sunday,true
+98,End of Supported Range,2099,12,31,4403916,12022625,4,12,2.7300,Thursday,Thursday,true
+99,Leap Year Date,2024,2,29,4414125,11936041,4,11,2.7041,Thursday,Thursday,true
+99,Y2K,2000,1,1,4353959,11830250,4,11,2.7171,Saturday,Saturday,true
+99,Pre-Y2K,1999,12,31,4175916,11806250,4,11,2.8272,Friday,Friday,true
+99,Syrian Independence Day,1946,4,17,4213625,12364833,4,12,2.9345,Wednesday,Wednesday,true
+99,Bastille Day,1789,7,14,4168792,11953750,4,11,2.8674,Tuesday,Tuesday,true
+99,Communist Manifesto Publication,1848,2,21,4388125,11879459,4,11,2.7072,Monday,Monday,true
+99,Christmas 2025,2025,12,25,4281541,12198959,4,12,2.8492,Thursday,Thursday,true
+99,Moon Landing,1969,7,20,4198708,12077542,4,12,2.8765,Sunday,Sunday,true
+99,End of Supported Range,2099,12,31,4299875,12141916,4,12,2.8238,Thursday,Thursday,true
+100,Leap Year Date,2024,2,29,4419250,11923833,4,11,2.6982,Thursday,Thursday,true
+100,Y2K,2000,1,1,4341709,11833708,4,11,2.7256,Saturday,Saturday,true
+100,Pre-Y2K,1999,12,31,4198208,11833750,4,11,2.8188,Friday,Friday,true
+100,Syrian Independence Day,1946,4,17,4253250,11847083,4,11,2.7854,Wednesday,Wednesday,true
+100,Bastille Day,1789,7,14,4502500,12657041,4,12,2.8111,Tuesday,Tuesday,true
+100,Communist Manifesto Publication,1848,2,21,4501958,11890708,4,11,2.6412,Monday,Monday,true
+100,Christmas 2025,2025,12,25,4302000,11997584,4,11,2.7888,Thursday,Thursday,true
+100,Moon Landing,1969,7,20,4430125,12321709,4,12,2.7813,Sunday,Sunday,true
+100,End of Supported Range,2099,12,31,4549709,12414750,4,12,2.7287,Thursday,Thursday,true
