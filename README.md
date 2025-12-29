@@ -127,4 +127,4 @@ The Doomsday algorithm works because: The calendar repeats in predictable cycles
 
 ## I did not come up with this, obviously.
 
-Algorithm invented by John Conway, British mathematician.
+Algorithm at its core is invented by John Conway, British mathematician. This is a clean reworking of it cuz I been fascinated with it as of late.
